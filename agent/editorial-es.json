@@ -1,5 +1,23 @@
 [
   {
+    "slug": "teamviewer-parche-critico-pymes",
+    "date": "2026-12-11",
+    "category": "Seguridad digital",
+    "title": "TeamViewer: ¿ya actualizaste todos los equipos?",
+    "summary": "TeamViewer publicó un parche crítico el 7 de diciembre. Si tu pyme usa la herramienta para soporte remoto, revisa también los equipos que mantiene un proveedor externo.",
+    "paragraphs": [
+      "El aviso TV-2026-1017 identifica una vulnerabilidad crítica (CVE-2026-125690) en clientes de TeamViewer Remote, Tensor y ONE. Un dispositivo afectado podría quedar expuesto a un acceso no autorizado. Al publicar el aviso, TeamViewer indicó que no tenía señales de explotación. El aviso confirma la vulnerabilidad y la disponibilidad de parches.",
+      "Empieza por pedir a tu equipo de TI o a tu proveedor de soporte un inventario de los equipos que usan TeamViewer. Incluye puestos de trabajo, equipos de sucursales y copias portátiles de QuickSupport. Comprueba qué versión tiene cada equipo y quién se encarga de actualizarlo.",
+      "Para los clientes actuales de escritorio, el boletín indica la versión corregida 15.84.7. En móviles y ramas antiguas, consulta la tabla oficial para tu cliente y plataforma. Si no puedes actualizar un equipo afectado de inmediato, TeamViewer recomienda detener sus aplicaciones y servicios hasta aplicar el parche. Coordínalo con soporte para prever cómo se atenderán las incidencias mientras tanto."
+    ],
+    "sources": [
+      ["Boletín oficial de TeamViewer TV-2026-1017", "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"]
+    ],
+    "art": [
+      ["teamviewer-portada-stragta.png", "TeamViewer: ¿ya actualizaste todos los equipos? Ilustración de un puesto de trabajo con ventanas de soporte remoto."]
+    ]
+  },
+  {
     "slug": "gemini-correo-de-trabajo",
     "date": "2026-12-09",
     "category": "Inteligencia artificial",
