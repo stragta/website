@@ -1,0 +1,54 @@
+[
+  {
+    "slug": "gemini-correo-de-trabajo",
+    "date": "2026-12-09",
+    "category": "Inteligencia artificial",
+    "title": "Gemini entra en el correo de trabajo",
+    "summary": "Google amplía el acceso a su agente para empresas. Un ejemplo en Gmail plantea una pregunta: ¿qué información necesita consultar antes de redactar?",
+    "paragraphs": [
+      "Google anunció la expansión internacional de su agente Gemini para empresas. Su integración con Gmail y otras aplicaciones de Workspace se despliega de forma gradual y depende del plan.",
+      "En un ejemplo de Google, Gemini consulta en Drive el calendario de un proyecto y prepara una respuesta para un cliente. La persona revisa el borrador y decide si lo envía. Para entonces, el agente ya ha consultado información de trabajo."
+    ],
+    "sources": [
+      ["Anuncio de Google", "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"],
+      ["Detalles de Google Workspace", "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"]
+    ],
+    "art": [
+      ["gemini-portada-stragta.png", "Gemini entra en el correo de trabajo. ¿Qué le dejarías leer antes de responder?"]
+    ]
+  },
+  {
+    "slug": "microsoft-supervision-de-agentes",
+    "date": "2026-12-08",
+    "category": "Gobernanza de IA",
+    "title": "Microsoft advierte sobre la comunicación entre agentes de IA",
+    "summary": "Brad Smith plantea un problema de supervisión: ¿cómo revisar lo que acuerdan dos agentes si las personas no pueden interpretar lo que se dicen?",
+    "paragraphs": [
+      "Brad Smith, presidente y vicepresidente del consejo de Microsoft, publicó una advertencia sobre la supervisión humana de la IA. En ella describe cómo algunos agentes empiezan a buscar a otros agentes para coordinarse y menciona comunicaciones que los humanos no pueden interpretar, a las que llama neuralese.",
+      "Imagina que un agente de calendario negocia una cita con otro. Ver la cita final te dice cuándo será. Para entender cómo se tomó la decisión también querrías saber qué datos se compartieron, qué condiciones se aceptaron y quién podía autorizar el cambio. Es un ejemplo hipotético de la dificultad que plantea Smith."
+    ],
+    "sources": [
+      ["Artículo original de Brad Smith en Microsoft", "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"]
+    ],
+    "art": [
+      ["microsoft-portada-stragta.png", "¿Qué se dicen los agentes de IA? Ilustración de Brad Smith junto al titular sobre supervisión humana."]
+    ]
+  },
+  {
+    "slug": "bitcoin-claves-computacion-cuantica",
+    "date": "2026-12-08",
+    "category": "Computación cuántica",
+    "title": "Bitcoin y los 21 segundos de un escenario cuántico futuro",
+    "summary": "Un preprint estima cuánto podría tardar la recuperación de una clave privada en un escenario teórico con equipos cuánticos futuros ya preparados.",
+    "paragraphs": [
+      "Un equipo de investigación estima que, bajo los supuestos de su estudio, un conjunto de ordenadores cuánticos futuros podría recuperar una clave privada del tipo que usa Bitcoin en unos 21 segundos tras una fase previa de preparación. El cálculo describe un escenario teórico con hardware que el estudio presupone.",
+      "Una clave privada permite autorizar transferencias de los fondos que controla. Esa función explica por qué el tiempo estimado importa para la seguridad de Bitcoin y por qué conviene distinguir una proyección sobre hardware futuro de una capacidad demostrada hoy."
+    ],
+    "sources": [
+      ["Preprint original en arXiv", "https://arxiv.org/abs/2612.13694"]
+    ],
+    "art": [
+      ["bitcoin-portada-stragta.png", "Portada sobre la estimación de 21 segundos en un escenario cuántico futuro."]
+    ]
+  }
+]

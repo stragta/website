@@ -89,6 +89,7 @@
     <span class="nav-logo-tagline">Guía estratégica para decisiones tecnológicas</span>
   </a>
   <div class="nav-right">
+    <a class="nav-lang" href="/es/noticias/">Noticias</a>
     <a class="nav-lang" href="/">EN</a>
     <a class="nav-cta" href="/es/contacto/">Hablemos</a>
   </div>
@@ -276,17 +277,40 @@
   <section id="news">
     <div class="news-header">
       <div>
-        <div class="news-badge">En vivo · Actualizado diariamente</div>
         <div class="section-label">Tecnología e Innovación</div>
         <h2 class="section-title" style="font-size:clamp(1.7rem,2.8vw,2.6rem)">Lo que está dando<br/>forma al futuro.</h2>
       </div>
       <div style="max-width:270px">
-        <p style="font-size:.78rem;color:var(--muted);line-height:1.82;font-weight:400">Curado a diario por nuestro agente de investigación. Titulares que importan a los directivos que navegan el cambio tecnológico.</p>
-        <p class="news-note" id="news-updated"></p>
+        <a class="editorial-link" href="/es/noticias/">Ver archivo de noticias →</a>
       </div>
     </div>
-    <div class="news-grid" id="news-grid">
-      <div class="news-loading">Cargando noticias...</div>
+    <div class="news-grid editorial-grid">
+      <!-- editorial:start -->
+<a class="news-card" href="/es/noticias/gemini-correo-de-trabajo/">
+  <div class="editorial-cover"><img src="/assets/images/noticias/gemini-portada-stragta.png" alt="Gemini entra en el correo de trabajo. ¿Qué le dejarías leer antes de responder?" loading="lazy" decoding="async" /></div>
+  <div class="news-body">
+    <div class="news-meta"><span class="news-cat">Inteligencia artificial</span><span class="news-date"><time datetime="2026-12-09">9 de diciembre de 2026</time></span></div>
+    <h3 class="news-headline">Gemini entra en el correo de trabajo</h3>
+    <p class="news-summary">Google amplía el acceso a su agente para empresas. Un ejemplo en Gmail plantea una pregunta: ¿qué información necesita consultar antes de redactar?</p>
+  </div>
+</a>
+<a class="news-card" href="/es/noticias/microsoft-supervision-de-agentes/">
+  <div class="editorial-cover"><img src="/assets/images/noticias/microsoft-portada-stragta.png" alt="¿Qué se dicen los agentes de IA? Ilustración de Brad Smith junto al titular sobre supervisión humana." loading="lazy" decoding="async" /></div>
+  <div class="news-body">
+    <div class="news-meta"><span class="news-cat">Gobernanza de IA</span><span class="news-date"><time datetime="2026-12-08">8 de diciembre de 2026</time></span></div>
+    <h3 class="news-headline">Microsoft advierte sobre la comunicación entre agentes de IA</h3>
+    <p class="news-summary">Brad Smith plantea un problema de supervisión: ¿cómo revisar lo que acuerdan dos agentes si las personas no pueden interpretar lo que se dicen?</p>
+  </div>
+</a>
+<a class="news-card" href="/es/noticias/bitcoin-claves-computacion-cuantica/">
+  <div class="editorial-cover"><img src="/assets/images/noticias/bitcoin-portada-stragta.png" alt="Portada sobre la estimación de 21 segundos en un escenario cuántico futuro." loading="lazy" decoding="async" /></div>
+  <div class="news-body">
+    <div class="news-meta"><span class="news-cat">Computación cuántica</span><span class="news-date"><time datetime="2026-12-08">8 de diciembre de 2026</time></span></div>
+    <h3 class="news-headline">Bitcoin y los 21 segundos de un escenario cuántico futuro</h3>
+    <p class="news-summary">Un preprint estima cuánto podría tardar la recuperación de una clave privada en un escenario teórico con equipos cuánticos futuros ya preparados.</p>
+  </div>
+</a>
+      <!-- editorial:end -->
     </div>
   </section>
 
@@ -304,7 +328,6 @@
   <script src="/assets/js/main.js"></script>
   <script src="/assets/js/globe.js"></script>
   <script src="/assets/js/reviews.js"></script>
-  <script src="/assets/js/news.js" data-lang="es"></script>
   <!-- PACO: isolated so it can later be replaced by Odoo Live Chat -->
   <script src="/assets/js/paco.js" data-server="https://paco-production-9beb.up.railway.app" data-name="PACO" data-primary="#1A1A17" data-lang="es" data-privacy="/es/privacidad/"></script>
 

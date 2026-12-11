@@ -1,5 +1,19 @@
 # STRAGTA Website
 
+## Noticias en español
+
+El catálogo editorial vive en `agent/editorial-es.json`. Añade cada noticia con
+un identificador único y permanente, la fecha, los textos y las fuentes. Los
+artes opcionales van en `assets/images/noticias/`.
+
+Ejecuta `node agent/render-editorial-es.mjs` (Node.js 22 o superior) desde la
+raíz. El script genera las páginas individuales y el archivo por mes. Las tres
+noticias más recientes sustituyen las tarjetas de portada. Conserva las fichas
+anteriores en el catálogo para mantener el histórico y sus enlaces.
+
+Incluye las páginas generadas al publicar. La portada española usa este catálogo
+editorial y la inglesa sigue leyendo el boletín anterior.
+
 Static website for Stragta, a Madrid-based technology consulting partner serving Europe in English and Spain / LATAM in Spanish.
 
 ## Integration boundaries

@@ -542,6 +542,31 @@ h1.hero-title em {
   padding: 4rem; color: var(--muted); font-size: 0.85rem;
 }
 
+/* ── SPANISH NEWS ARCHIVE ── */
+.editorial-grid .news-card { color: inherit; text-decoration: none; }
+.editorial-cover {
+  display: grid;
+  place-items: center;
+  background: #1a1a17;
+  color: var(--cream);
+  height: clamp(196px, 23vw, 320px);
+}
+#news .editorial-grid .editorial-cover { height: auto; aspect-ratio: 4 / 5; }
+.editorial-cover img { width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+.editorial-cover span { margin: 1rem; text-align: center; font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 800; border-bottom: 3px solid var(--accent); }
+.editorial-link { color: var(--text); font-weight: 700; font-size: .85rem; }
+.editorial-page { max-width: 1200px; margin: auto; padding: 8rem 5% 5rem; }
+.editorial-page h1 { font-size: clamp(2.4rem, 6vw, 4.5rem); line-height: 1.05; letter-spacing: -.05em; margin: 1rem 0; }
+.editorial-month { margin: 2rem 0 1rem; text-transform: capitalize; }
+.editorial-story { max-width: 760px; }
+.editorial-story p { margin: 1rem 0; }
+.editorial-story time { color: var(--muted); }
+.editorial-byline { color: var(--muted); font-size: .9rem; }
+.editorial-art { margin: 0 0 2rem; }
+.editorial-art img { display: block; width: min(100%, 340px); height: auto; }
+.editorial-story > .editorial-cover { margin-bottom: 2rem; }
+#main-nav .nav-right:has(a[href="/es/noticias/"]) { gap: clamp(.55rem, 2vw, 1.4rem); }
+
 /* ── CONTACT ── */
 #contact {
   padding: 7rem 10%;
