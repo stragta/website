@@ -10,8 +10,18 @@ Escribe un titular fiel al hecho, un resumen y una explicación breve con accion
 concretas. En seguridad digital, distingue los avisos preventivos de los
 incidentes confirmados y céntrate en las medidas de protección.
 
-Crea una portada vertical 4:5 en español con el logo original de STRAGTA y
-colócala en `assets/images/noticias/`. Añade la ficha y su fuente al catálogo.
+## Diseño de la portada
+
+- Crea una portada vertical 4:5 en español. Usa un fondo de grafito a casi negro
+  y un titular blanco, grande y legible.
+- Usa el verde lima oficial de STRAGTA (`#B8F020`, variable `--accent` de la web)
+  para filetes, separadores y otros acentos. Sustituye los acentos rojos de las
+  referencias anteriores por este verde.
+- Incluye siempre el logo original de STRAGTA como firma visible, encima de la
+  fuente. Insértalo desde el archivo oficial y conserva sus proporciones,
+  tipografía y colores. Comprueba que se lea al tamaño de la tarjeta.
+
+Guarda la portada en `assets/images/noticias/`. Añade la ficha y su fuente al catálogo.
 Conserva las noticias previas y sus identificadores. Regenera con
 `node agent/render-editorial-es.mjs` y verifica la portada, el archivo, la página
 del artículo y la firma de Vicky. La versión inglesa queda fuera de esta edición.
