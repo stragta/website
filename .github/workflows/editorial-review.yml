@@ -1,0 +1,28 @@
+name: Revisión editorial de Vicky
+
+on:
+  pull_request:
+    paths:
+      - 'agent/editorial-es.json'
+      - 'agent/render-editorial-es.mjs'
+      - 'assets/images/noticias/**'
+      - 'es/index.html'
+      - 'es/noticias/**'
+      - '.github/workflows/editorial-review.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  editorial:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Comprobar la edición generada
+        run: |
+          node agent/render-editorial-es.mjs
+          git diff --exit-code -- es/index.html es/noticias
+          test -z "$(git ls-files --others --exclude-standard -- es/noticias)"
