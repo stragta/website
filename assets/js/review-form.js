@@ -1,4 +1,4 @@
-const REVIEW_ENDPOINT = '';
+const REVIEW_ENDPOINT = 'https://script.google.com/macros/s/AKfycbwv-eill_3G67-Co1B_-GDFoZF4D8M5VWAhEudnBE0Ft1QKjIRlSHUVtqgau2Vftjmq/exec';
 
 const reviewForm = document.getElementById('review-form');
 const reviewStatus = document.getElementById('review-status');
