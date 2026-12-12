@@ -567,13 +567,24 @@ h1.hero-title em {
 .editorial-story > .editorial-cover { margin-bottom: 2rem; }
 #main-nav .nav-right:has(a[href="/es/noticias/"]) { gap: clamp(.55rem, 2vw, 1.4rem); }
 
+html[lang="es"] .editorial-page .editorial-grid .editorial-cover:has(> img) {
+  display: block;
+  height: auto;
+  aspect-ratio: auto;
+}
+html[lang="es"] .editorial-page .editorial-grid .editorial-cover > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 @media (max-width: 768px) {
-  html[lang="es"] :is(#news, .editorial-page) .editorial-grid .editorial-cover:has(> img) {
+  html[lang="es"] #news .editorial-grid .editorial-cover:has(> img) {
     display: block;
     height: auto;
     aspect-ratio: auto;
   }
-  html[lang="es"] :is(#news, .editorial-page) .editorial-grid .editorial-cover > img {
+  html[lang="es"] #news .editorial-grid .editorial-cover > img {
     display: block;
     width: 100%;
     height: auto;
