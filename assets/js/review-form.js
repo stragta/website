@@ -1,3 +1,5 @@
+const REVIEW_ENDPOINT = '';
+
 const reviewForm = document.getElementById('review-form');
 const reviewStatus = document.getElementById('review-status');
 const rating = reviewForm.elements.rating;
@@ -14,10 +16,14 @@ function updateReviewStars() {
 
 resetReviewTimer();
 rating.addEventListener('change', updateReviewStars);
-reviewButton.disabled = false;
+if (REVIEW_ENDPOINT) {
+  reviewStatus.textContent = '';
+  reviewButton.disabled = false;
+}
 
 reviewForm.addEventListener('submit', async (event) => {
   event.preventDefault();
+  if (!REVIEW_ENDPOINT) return;
 
   const data = new FormData(reviewForm);
   if (Date.now() - Number(data.get('form_started_at')) < 2500) {
@@ -31,7 +37,7 @@ reviewForm.addEventListener('submit', async (event) => {
   reviewStatus.textContent = 'Enviando reseña…';
 
   try {
-    const response = await fetch(CONTACT_ENDPOINT, { method: 'POST', body: data });
+    const response = await fetch(REVIEW_ENDPOINT, { method: 'POST', body: data });
     const result = await response.json();
     if (!response.ok || result.reviewSaved !== true) throw new Error('Review not saved');
 

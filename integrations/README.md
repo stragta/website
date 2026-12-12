@@ -16,13 +16,15 @@ After deployment, set `CONTACT_ENDPOINT` in `assets/js/contact.js` to the new we
 
 ## Website reviews
 
-`/es/resenas/` uses the same published web app as contact. Before publishing
-the new page, update the existing Apps Script deployment with
-`google-apps-script/contact-form.gs` and keep its current URL and properties.
-The first accepted review creates the **Reseñas web** tab in the contact
-spreadsheet. Verify a synthetic submission returns `reviewSaved: true` to the
-website and lands in that tab, then remove the test row. Also verify the
-existing contact flow after updating the deployment.
+`/es/resenas/` uses the dedicated `google-apps-script/review-form.gs`
+receiver. Set `STRAGTA_REVIEW_SHEET_ID` on the standalone Apps Script project.
+The first accepted review creates the **Reseñas web** tab in that spreadsheet.
+
+Deploy the standalone project as a web app that executes as its owner and
+accepts website submissions. Set `REVIEW_ENDPOINT` in
+`assets/js/review-form.js` to its deployment URL. Verify a synthetic browser
+submission returns `reviewSaved: true` and lands in the reviews tab before
+publishing the page, then remove the test row.
 
 ## Future Odoo adapter
 
