@@ -29,6 +29,7 @@
   },
   {
     "slug": "google-meet-notas-portugues-portugal",
+    "related": ["gemini-correo-de-trabajo", "gpt-6-3-astra-audio-video-demo"],
     "date": "2026-12-12",
     "category": "Productividad",
     "title": "Google Meet incorpora notas automáticas en portugués de Portugal",
@@ -53,6 +54,7 @@
   },
   {
     "slug": "gpt-6-3-astra-audio-video-demo",
+    "related": ["google-sheets-paneles-en-espanol-con-gemini", "microsoft-supervision-de-agentes"],
     "date": "2026-12-11",
     "category": "Inteligencia artificial",
     "title": "GPT-6.3 Astra analiza el audio y el vídeo de una demo a la vez",
@@ -87,6 +89,7 @@
   },
   {
     "slug": "google-sheets-paneles-en-espanol-con-gemini",
+    "related": ["gpt-6-3-astra-audio-video-demo", "gemini-correo-de-trabajo"],
     "date": "2026-12-11",
     "category": "Productividad",
     "title": "Google Sheets ya crea paneles en español con Gemini",
@@ -133,6 +136,7 @@
   },
   {
     "slug": "gemini-correo-de-trabajo",
+    "related": ["google-sheets-paneles-en-espanol-con-gemini", "google-meet-notas-portugues-portugal"],
     "date": "2026-12-09",
     "category": "Inteligencia artificial",
     "title": "Gemini entra en el correo de trabajo",
@@ -151,6 +155,7 @@
   },
   {
     "slug": "microsoft-supervision-de-agentes",
+    "related": ["gpt-6-3-astra-audio-video-demo"],
     "date": "2026-12-08",
     "category": "Gobernanza de IA",
     "title": "Microsoft advierte sobre la comunicación entre agentes de IA",

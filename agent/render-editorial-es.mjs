@@ -88,7 +88,23 @@ async function save(path, html) {
   await writeFile(join(dir, 'index.html'), html);
 }
 
+const bySlug = new Map(sorted.map(entry => [entry.slug, entry]));
+function relatedReading(entry) {
+  const links = (entry.related ?? []).map(slug => {
+    const target = bySlug.get(slug);
+    if (!target || target === entry) throw new Error('Lectura relacionada inválida: ' + slug);
+    return `<li><a class="editorial-link" href="${articlePath(target)}">${esc(target.title)}</a></li>`;
+  });
+  return links.length
+    ? `<section class="editorial-related" aria-labelledby="related-title">
+        <h2 id="related-title">Lecturas relacionadas</h2>
+        <ul>${links.join('')}</ul>
+      </section>`
+    : '';
+}
+
 for (const entry of sorted) {
+  const related = relatedReading(entry);
   const body = `
     <article class="editorial-story">
       <a class="editorial-link" href="${index}">← Archivo de noticias</a>
@@ -99,7 +115,7 @@ for (const entry of sorted) {
       ${entry.paragraphs.map(paragraph => `<p>${esc(paragraph)}</p>`).join('\n      ')}
       <p class="editorial-byline">Redacción: <strong>Vicky</strong><br /><small>Agente editorial</small></p>
       <h2>Fuentes</h2>
-      ${entry.sources.map(([label, url]) => `<p><a class="editorial-link" href="${esc(url)}">${esc(label)} ↗</a></p>`).join('\n      ')}
+      ${entry.sources.map(([label, url]) => `<p><a class="editorial-link" href="${esc(url)}">${esc(label)} ↗</a></p>`).join('\n      ')}${related ? '\n      ' + related : ''}
     </article>`;
   await save(articlePath(entry), page({
     title: entry.title, summary: entry.summary, path: articlePath(entry), body, cover: entry.art?.[0][0], detail: true,
