@@ -117,10 +117,12 @@ await save(index, page({
   path: index, body: `\n    <h1>Archivo de noticias</h1>${archive}\n  `,
 }));
 
-const start = '<!-- editorial:start -->';
-const end = '<!-- editorial:end -->';
-const first = html.indexOf(start);
-const last = html.indexOf(end);
-if (first < 0 || last < first) throw new Error('No se encontró la sección editorial de portada');
-const cards = sorted.slice(0, 3).map(card).join('\n');
-await writeFile(home, html.slice(0, first + start.length) + '\n' + cards + '\n      ' + html.slice(last));
+if (!process.argv.includes('--archive-only')) {
+  const start = '<!-- editorial:start -->';
+  const end = '<!-- editorial:end -->';
+  const first = html.indexOf(start);
+  const last = html.indexOf(end);
+  if (first < 0 || last < first) throw new Error('No se encontró la sección editorial de portada');
+  const cards = sorted.slice(0, 3).map(card).join('\n');
+  await writeFile(home, html.slice(0, first + start.length) + '\n' + cards + '\n      ' + html.slice(last));
+}
