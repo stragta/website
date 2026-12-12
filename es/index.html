@@ -18,9 +18,9 @@
   <meta name="theme-color" content="#F2F0EA" />
 
   <link rel="canonical" href="https://www.stragta.com/es/" />
-  <link rel="alternate" hreflang="en" href="https://www.stragta.com/" />
+  <link rel="alternate" hreflang="en" href="https://www.stragta.com/en/" />
   <link rel="alternate" hreflang="es" href="https://www.stragta.com/es/" />
-  <link rel="alternate" hreflang="x-default" href="https://www.stragta.com/" />
+  <link rel="alternate" hreflang="x-default" href="https://www.stragta.com/es/" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
@@ -80,7 +80,7 @@
   }
   </script>
 </head>
-<body>
+<body class="corporate-home">
 
  <!-- NAV -->
 <nav id="main-nav">
@@ -89,8 +89,10 @@
     <span class="nav-logo-tagline">Guía estratégica para decisiones tecnológicas</span>
   </a>
   <div class="nav-right">
+    <a class="nav-lang" href="#services">Servicios</a>
+    <a class="nav-lang" href="/formacion/">Formación</a>
     <a class="nav-lang" href="/es/noticias/">Noticias</a>
-    <a class="nav-lang" href="/">EN</a>
+    <a class="nav-lang" href="/en/" hreflang="en" lang="en" aria-label="English">EN</a>
     <a class="nav-cta" href="/es/contacto/">Hablemos</a>
   </div>
 </nav>
@@ -112,12 +114,11 @@
         <em>Para que tu empresa funcione mejor.</em>
       </h1>
       <div class="hero-body">
-        <p class="hero-sub reveal d1">
-          La tecnología avanza rápido, pero no toda novedad merece adoptarse.
-          Ayudamos a las organizaciones a evaluar hardware, software, opciones ERP, sistemas de IA, seguridad y flujos de trabajo digitales,
-          y a convertir ese análisis en decisiones claras, talleres y webinars prácticos,
-          e implementación con confianza en toda la empresa.
-        </p>
+        <p class="hero-sub reveal d1">Te ayudamos a elegir tecnología, optimizar procesos e incorporar IA con criterio. Te acompañamos desde la evaluación hasta la implantación y la formación.</p>
+        <div class="corporate-actions">
+          <a class="nav-cta" href="/es/contacto/">Hablemos de tu empresa</a>
+          <a class="corporate-secondary" href="#services">Conoce nuestros servicios</a>
+        </div>
       </div>
     </div>
   </section>
@@ -133,105 +134,57 @@
         Somos tu guía estratégica, traduciendo lo que emerge en decisiones que puedes tomar con confianza hoy.</p>
     </div>
     <div class="services-grid reveal">
+      <article class="srv" id="servicio-estrategia">
+        <span class="srv-num">01</span>
+        <h3 class="srv-title">Estrategia y transformación digital</h3>
+        <p class="srv-desc">Revisamos procesos, cuentas de Gmail, archivos dispersos y costes de licencias. Trazamos una hoja de ruta de digitalización y acompañamos a dirección y equipos para decidir qué cambiar primero.</p>
+        <a class="service-action" href="/es/contacto/" aria-label="Hablemos sobre Estrategia y transformación digital">Hablemos</a>
 
-      <div class="srv">
-        <div class="srv-num">01</div>
-        <svg class="srv-icon" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4">
-          <polyline points="2,20 9,12 15,16 23,6"/>
-          <circle cx="23" cy="6" r="2" fill="currentColor" stroke="none"/>
-          <line x1="2" y1="24" x2="26" y2="24"/>
-        </svg>
-        <h3 class="srv-title">Estrategia y Transformación Digital</h3>
-        <p class="srv-desc">La estrategia y el cambio deben avanzar juntos. Evaluamos tu tecnología y modelo operativo, definimos una hoja de ruta enfocada y guiamos a las personas, procesos y métricas que hacen que el cambio perdure.</p>
-        <div class="srv-tags">
-          <span class="srv-tag">Auditoría tecnológica</span>
-          <span class="srv-tag">Hoja de ruta</span>
-          <span class="srv-tag">Diseño de procesos</span>
-          <span class="srv-tag">Gestión del cambio</span>
-        </div>
-      </div>
+      </article>
+      <article class="srv" id="servicio-sistemas">
+        <span class="srv-num">02</span>
+        <h3 class="srv-title">Sistemas empresariales</h3>
+        <p class="srv-desc">Evaluamos e implantamos ERP, CRM y herramientas de colaboración como Odoo, Google Workspace y Microsoft 365. Comparamos migración, soporte y coste total con opciones como LibreOffice y Linux para que el equipo pueda trabajar con datos y herramientas conectados.</p>
+        <a class="service-action" href="/es/contacto/" aria-label="Hablemos sobre Sistemas empresariales">Hablemos</a>
 
-      <div class="srv">
-        <div class="srv-num">02</div>
-        <svg class="srv-icon" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4">
-          <ellipse cx="14" cy="6" rx="10" ry="3.5"/>
-          <path d="M4 6v8c0 1.9 4.5 3.5 10 3.5s10-1.6 10-3.5V6"/>
-          <path d="M4 14v8c0 1.9 4.5 3.5 10 3.5s10-1.6 10-3.5v-8"/>
-        </svg>
-        <h3 class="srv-title">Implementación ERP</h3>
-        <p class="srv-desc">Convertimos necesidades operativas en una implantación ERP ajustada al estándar: descubrimiento de procesos, configuración, datos limpios, formación por rol y apoyo al arranque. Utilizamos Odoo cuando encaja con el modelo operativo.</p>
-        <div class="srv-tags">
-          <span class="srv-tag">Odoo</span>
-          <span class="srv-tag">Ajuste al estándar</span>
-          <span class="srv-tag">Migración de datos</span>
-          <span class="srv-tag">Formación ERP</span>
-        </div>
-      </div>
+      </article>
+      <article class="srv" id="servicio-ia-datos">
+        <span class="srv-num">03</span>
+        <h3 class="srv-title">IA, datos y automatización</h3>
+        <p class="srv-desc">Probamos agentes, chatbots e IA generativa en tareas concretas, como automatizar documentos. Organizamos datos y diseñamos paneles de inteligencia de negocio con Power BI u otras herramientas. Evaluamos modelos locales y en la nube según el coste y los datos que deban manejar.</p>
+        <a class="service-action" href="/es/contacto/" aria-label="Hablemos sobre IA, datos y automatización">Hablemos</a>
+        <a class="service-action" href="/es/noticias/google-sheets-paneles-en-espanol-con-gemini/">Lectura: paneles en Google Sheets</a>
+      </article>
+      <article class="srv" id="servicio-seguridad">
+        <span class="srv-num">04</span>
+        <h3 class="srv-title">Seguridad e infraestructura</h3>
+        <p class="srv-desc">Diagnosticamos riesgos en accesos, redes, servidores y almacenamiento. Ayudamos a prevenir fraude e ingeniería social y a priorizar medidas de protección del perímetro digital, copias de respaldo y continuidad. Acompañamos al equipo con formación y un plan de acción.</p>
+        <a class="service-action" href="/es/contacto/" aria-label="Hablemos sobre Seguridad e infraestructura">Hablemos</a>
 
-      <a class="srv srv-link" href="/formacion/" aria-label="Ver los recursos de Formación Ejecutiva">
-        <div class="srv-num">03</div>
-        <svg class="srv-icon" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4">
-          <rect x="2" y="16" width="24" height="9" rx="1"/>
-          <path d="M8 16v-6l6-5 6 5v6"/>
-          <line x1="6" y1="21" x2="8" y2="21"/>
-          <line x1="11" y1="21" x2="13" y2="21"/>
-        </svg>
-        <h3 class="srv-title">Formación Ejecutiva</h3>
-        <p class="srv-desc">Programas intensivos y prácticos para directivos. Tu equipo de liderazgo sale con habilidades reales y un lenguaje común para navegar la tecnología, no solo un certificado que nadie volverá a abrir.</p>
-        <div class="srv-tags">
-          <span class="srv-tag">Alfabetización IA</span>
-          <span class="srv-tag">Talleres</span>
-          <span class="srv-tag">Presencial y remoto</span>
-          <span class="srv-tag">Programas a medida</span>
-        </div>
-      </a>
+      </article>
+      <article class="srv" id="servicio-audiovisual">
+        <span class="srv-num">05</span>
+        <h3 class="srv-title">Tecnología audiovisual</h3>
+        <p class="srv-desc">Planificamos salas y videoconferencias, producción de pódcast y videopódcast y streaming multicámara. Diseñamos estudios y departamentos de contenidos y evaluamos herramientas de IA audiovisual para reducir la preparación y facilitar la producción.</p>
+        <a class="service-action" href="/es/contacto/" aria-label="Hablemos sobre Tecnología audiovisual">Hablemos</a>
 
-      <div class="srv">
-        <div class="srv-num">04</div>
-        <svg class="srv-icon" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4">
-          <rect x="2" y="2" width="24" height="24" rx="2"/>
-          <path d="M8 14l4 4 8-8"/>
-          <circle cx="14" cy="14" r="5" stroke-dasharray="3 2"/>
-        </svg>
-        <h3 class="srv-title">Integración de IA</h3>
-        <p class="srv-desc">Diseñamos flujos de trabajo con IA y agentes alrededor de operaciones reales: agentes que usan herramientas y datos aprobados, derivan el trabajo a personas cuando hace falta criterio y dejan un registro auditable. Tu equipo adopta IA con un gobierno claro, no solo otra licencia.</p>
-        <div class="srv-tags">
-          <span class="srv-tag">IA Generativa</span>
-          <span class="srv-tag">Agentes de IA</span>
-          <span class="srv-tag">Aprobación humana</span>
-          <span class="srv-tag">Gobierno de IA</span>
-          <span class="srv-tag">Integración LLM</span>
-        </div>
-      </div>
-
+      </article>
+      <article class="srv" id="servicio-formacion">
+        <span class="srv-num">06</span>
+        <h3 class="srv-title">Formación empresarial</h3>
+        <p class="srv-desc">Preparamos talleres, webinars y formación ejecutiva sobre IA, seguridad, herramientas de trabajo y producción audiovisual. Los equipos practican con tareas reales y se llevan recursos para aplicar lo aprendido.</p>
+        <a class="service-action" href="/es/contacto/" aria-label="Hablemos sobre Formación empresarial">Hablemos</a>
+        <a class="service-action" href="/formacion/" id="pluspetrol-resources">Ver recursos de Formación</a><a class="service-action" href="/es/noticias/gpt-6-3-astra-audio-video-demo/">Lectura: analizar una demo con Astra</a>
+      </article>
     </div>
   </section>
 </div>
 
-  <!-- PLUSPETROL RESOURCE HUB -->
-  <section class="pp-home-resource" id="pluspetrol-resources">
-    <div class="pp-home-resource-inner">
-      <div class="pp-home-resource-grid">
-        <div>
-          <div class="section-label reveal">Recurso abierto · Formación en IA</div>
-          <h2 class="reveal d1">Un sistema agéntico.<br/><em>Una ruta para entenderlo.</em></h2>
-        </div>
-        <div>
-          <p class="pp-home-resource-copy reveal d2">Hemos reunido una guía práctica, una construcción desde cero y una base preparada para explorar cómo trabajan juntos un Investigador, un Bibliotecario y un Coordinador.</p>
-          <div class="pp-home-resource-actions reveal d3"><a class="pp-button lime" href="/formacion/pluspetrol/">Explorar el recurso</a><a class="pp-button secondary" href="/es/contacto/">Hablar sobre formación</a></div>
-        </div>
-      </div>
-      <p class="pp-home-resource-meta reveal d2">Prompts listos para copiar y pegar · Fuentes y límites visibles · Datos de demostración separados · Revisión humana</p>
-    </div>
-  </section>
-
   <!-- PHILOSOPHY -->
   <section id="philosophy">
     <div class="phil-inner">
-      <div class="section-label reveal">Nuestra convicción</div>
-      <blockquote class="phil-quote reveal d1">La mayoría de la tecnología fracasa. No porque sea mala, sino porque está <em>mal introducida.</em></blockquote>
-      <p class="reveal d2" style="font-size:.8rem;font-weight:600;color:var(--muted);letter-spacing:.06em;text-transform:uppercase">
-        Empezamos entendiendo tu negocio. La tecnología viene después.</p>
+      <h2 class="phil-quote reveal">Independencia tecnológica</h2>
+      <p class="reveal d1">Comparamos opciones según tus procesos, presupuesto y capacidad para mantenerlas. Al recomendar una herramienta, explicamos por qué, qué exige la migración y qué opciones tendrás si necesitas cambiar más adelante.</p>
     </div>
   </section>
 
@@ -281,7 +234,7 @@
         <h2 class="section-title" style="font-size:clamp(1.7rem,2.8vw,2.6rem)">Lo que está dando<br/>forma al futuro.</h2>
       </div>
       <div style="max-width:270px">
-        <a class="editorial-link" href="/es/noticias/">Ver archivo de noticias →</a>
+        <a class="editorial-link" href="/es/noticias/">Ver archivo de noticias en español</a>
       </div>
     </div>
     <div class="news-grid editorial-grid">
@@ -318,7 +271,7 @@
   <section id="contact"><div class="contact-inner"><div><div class="section-label reveal" style="color:var(--accent)">Ponte en contacto</div><h2 class="section-title reveal d1" style="margin-bottom:1.2rem">Veamos qué<br/>es posible.</h2><p class="reveal d2" style="font-size:.88rem;color:var(--muted);font-weight:400;line-height:1.88;margin-bottom:1.8rem">Cuéntanos qué necesitas resolver. Usa nuestra página de contacto y normalmente responderemos en un día hábil.</p><a class="submit-btn reveal d3" href="/es/contacto/">Abrir página de contacto</a></div><div class="reveal d1"><div class="free-box"><div>Primera conversación</div><div class="free-headline">Siempre gratuita.</div><p>Sin compromiso, sin presentación de ventas. Solo una conversación honesta sobre dónde estás y adónde quieres llegar.</p></div></div></div></section>
 
   <!-- FOOTER -->
-  <footer><a class="footer-back-top" href="#main-nav"><span aria-hidden="true">↑</span>Volver arriba</a><div class="footer-main"><div class="footer-partners"><span class="footer-partners-label">Partners</span><img class="footer-odoo-learning-partner" src="/assets/images/partners/odoo-learning-partner.png" alt="Odoo Learning Partner" /></div><div class="footer-copy">© 2026 STRAGTA · Madrid, España</div><div class="footer-links"><a href="/es/contacto/">Contacto</a><a href="/es/aviso-legal/">Legal</a><a href="/es/privacidad/">Privacidad</a><a href="/es/cookies/">Cookies</a><a href="https://www.instagram.com/stragta" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/company/stragta" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.tiktok.com/@stragta.com" target="_blank" rel="noopener">TikTok</a></div><a class="footer-lang" href="/">English</a></div></footer>
+  <footer><a class="footer-back-top" href="#main-nav"><span aria-hidden="true">↑</span>Volver arriba</a><div class="footer-main"><div class="footer-partners"><span class="footer-partners-label">Partners</span><img class="footer-odoo-learning-partner" src="/assets/images/partners/odoo-learning-partner.png" alt="Odoo Learning Partner" /></div><div class="footer-copy">© 2026 STRAGTA · Madrid, España</div><div class="footer-links"><a href="/es/contacto/">Contacto</a><a href="/es/aviso-legal/">Legal</a><a href="/es/privacidad/">Privacidad</a><a href="/es/cookies/">Cookies</a><a href="https://www.instagram.com/stragta" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/company/stragta" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.tiktok.com/@stragta.com" target="_blank" rel="noopener">TikTok</a></div><a class="footer-lang" href="/en/">English</a></div></footer>
 
   <!-- External libraries -->
   <script src="/assets/vendor/d3-7.8.5.min.js"></script>

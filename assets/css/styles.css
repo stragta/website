@@ -1173,3 +1173,47 @@ footer {
   .pp-home-resource-actions { align-items: stretch; flex-direction: column; }
   .pp-home-resource .pp-button { width: 100%; }
 }
+
+/* Corporate home and editorial reading */
+.corporate-home .nav-right { flex-wrap: wrap; gap: .6rem 1rem; }
+.corporate-home .nav-right a { white-space: nowrap; }
+.corporate-home .nav-cta { padding-inline: .85rem; }
+.corporate-home :is(a, button):focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.corporate-home #services, .corporate-home .srv { scroll-margin-top: 9rem; }
+.corporate-home .hero-body { flex-wrap: wrap; }
+.corporate-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem; }
+.corporate-actions .nav-cta { background: var(--accent); color: var(--text); }
+.corporate-secondary { color: var(--text); font-weight: 700; text-underline-offset: .2em; }
+.corporate-home .services-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.corporate-home .srv { padding: clamp(1.1rem, 3vw, 2.8rem); overflow-wrap: anywhere; }
+.corporate-home .srv-num { display: block; color: var(--accent); margin-bottom: .75rem; }
+.corporate-home .srv-desc { color: var(--cream); }
+.service-action { display: inline-block; color: var(--cream); margin: .85rem .65rem 0 0; font-size: .85rem; }
+.editorial-related { margin-top: 2rem; }
+.editorial-related ul { margin: .5rem 0 0 1.25rem; }
+.editorial-related li + li { margin-top: .35rem; }
+
+@media (max-width: 950px) {
+  .corporate-home .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .corporate-home #main-nav {
+    position: sticky;
+    flex-wrap: wrap;
+    height: auto;
+    gap: .35rem;
+    padding-block: .5rem;
+  }
+  .corporate-home #main-nav .nav-right { gap: .35rem .7rem; }
+}
+@media (max-width: 550px) {
+  .corporate-home .services-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 550px) {
+  .corporate-home { overflow-wrap: anywhere; }
+  .corporate-home :is(.services-top, .process-grid, .contact-inner) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .corporate-home :is(.proc-step, .rev-card) { padding-inline: 1.1rem; }
+  .corporate-home .nav-right a { white-space: normal; }
+}
