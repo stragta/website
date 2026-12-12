@@ -1,5 +1,33 @@
 [
   {
+    "slug": "maryland-emergencia-ciberataque-desempleo",
+    "date": "2026-12-12",
+    "category": "Seguridad digital",
+    "title": "Maryland declara la emergencia tras un ciberataque a su sistema de desempleo",
+    "summary": "El estado suspendió el portal BEACON para proteger los datos durante la investigación. La medida interrumpió la presentación de nuevas solicitudes y las certificaciones semanales de quienes ya tramitan la prestación.",
+    "paragraphs": [
+      "El gobernador de Maryland, Wes Moore, declaró el estado de emergencia el 11 de diciembre de 2026 tras una serie de incidentes de ciberseguridad, uno de ellos en el sistema estatal del seguro de desempleo. Maryland dejó temporalmente fuera de servicio el portal BEACON mientras investiga el incidente y aplica medidas de protección.",
+      "La declaración permite al estado movilizar recursos y activar los planes de emergencia de sus organismos. La Guardia Nacional de Maryland participa en la respuesta. Según el gobierno estatal, incidentes recientes también han afectado a otros estados de Estados Unidos. La interrupción descrita aquí corresponde al portal de Maryland.",
+      "Al anunciar la medida, el estado no dio una fecha de reapertura. El Departamento de Trabajo de Maryland preparaba vías alternativas para presentar solicitudes y certificaciones. El estado indicó que publicará las novedades en su sitio oficial de prestaciones por desempleo."
+    ],
+    "art": [
+      [
+        "maryland-emergencia-desempleo.png",
+        "Maryland declara la emergencia tras un ciberataque a su sistema de desempleo. Un mapa destaca Maryland en la costa este de Estados Unidos. Un símbolo de pausa sobre varias solicitudes representa la interrupción temporal de los trámites."
+      ]
+    ],
+    "sources": [
+      [
+        "Comunicado del gobernador de Maryland · 11 dic 2026",
+        "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
+      ],
+      [
+        "Información oficial para solicitantes de prestaciones",
+        "https://labor.maryland.gov/unemployment-insurance/"
+      ]
+    ]
+  },
+  {
     "slug": "google-meet-notas-portugues-portugal",
     "date": "2026-12-12",
     "category": "Productividad",
