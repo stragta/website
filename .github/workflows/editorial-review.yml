@@ -23,6 +23,6 @@ jobs:
           node-version: '22'
       - name: Comprobar la edición generada
         run: |
-          node agent/render-editorial-es.mjs
+          node agent/render-editorial-es.mjs --archive-only
           git diff --exit-code -- es/index.html es/noticias
           test -z "$(git ls-files --others --exclude-standard -- es/noticias)"
