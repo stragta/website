@@ -14,6 +14,18 @@ Set these Apps Script properties before deployment:
 
 After deployment, set `CONTACT_ENDPOINT` in `assets/js/contact.js` to the new web-app URL.
 
+## Website reviews
+
+`/es/resenas/` uses the dedicated `google-apps-script/review-form.gs`
+receiver. Set `STRAGTA_REVIEW_SHEET_ID` on the standalone Apps Script project.
+The first accepted review creates the **Reseñas web** tab in that spreadsheet.
+
+Deploy the standalone project as a web app that executes as its owner and
+accepts website submissions. Set `REVIEW_ENDPOINT` in
+`assets/js/review-form.js` to its deployment URL. Verify a synthetic browser
+submission returns `reviewSaved: true` and lands in the reviews tab before
+publishing the page, then remove the test row.
+
 ## Future Odoo adapter
 
 Keep the public fields and first-layer privacy text on `/contact/` and `/es/contacto/`. Replace the endpoint and submission code inside `assets/js/contact.js` with the Odoo CRM form or lead-creation adapter. Review the privacy policy, recipients, retention, lawful basis, and international-transfer text before publishing the Odoo integration.
