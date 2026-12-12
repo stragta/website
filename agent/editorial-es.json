@@ -1,5 +1,29 @@
 [
   {
+    "slug": "google-meet-notas-portugues-portugal",
+    "date": "2026-12-12",
+    "category": "Productividad",
+    "title": "Google Meet incorpora notas automáticas en portugués de Portugal",
+    "summary": "Google amplía a 25 idiomas las notas automáticas y las transcripciones de Meet. Las pymes que trabajan con equipos o proveedores portugueses pueden probar las actas en el idioma de la reunión.",
+    "paragraphs": [
+      "Google anunció el 8 de diciembre que Meet amplía de 8 a 25 los idiomas de sus notas automáticas y transcripciones. Entre las incorporaciones está el portugués de Portugal, que se suma al de Brasil. Google Workspace Updates, 8 de diciembre de 2026.",
+      "Para una pyme española que coordina pedidos con un proveedor portugués, el cambio permite probar si las notas recogen bien los compromisos de la reunión. Si la opción ya aparece en tu cuenta, programa una llamada interna de diez minutos en portugués de Portugal con datos ficticios. Acordad una entrega con responsable y fecha. Al terminar, comparad ambos datos con lo pactado antes de usar las notas como acta.",
+      "Google inició el despliegue el 8 de diciembre y prevé hasta 15 días para que la opción aparezca. Entre los planes de empresa compatibles están Business Standard y Business Plus, con la función habilitada por la organización. Meet usa un idioma hablado por reunión, y los idiomas recién incorporados generan notas de extensión estándar."
+    ],
+    "art": [
+      [
+        "google-meet-notas-portugues.png",
+        "Google Meet incorpora notas automáticas en portugués de Portugal. Ilustración de dos personas en una videollamada de trabajo. Junto al portátil, una hoja de ejemplo en portugués recoge un acuerdo: Ana entregará el pedido el 15 de diciembre."
+      ]
+    ],
+    "sources": [
+      [
+        "Google Workspace Updates · 8 dic 2026",
+        "https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html?m=1"
+      ]
+    ]
+  },
+  {
     "slug": "gpt-6-3-astra-audio-video-demo",
     "date": "2026-12-11",
     "category": "Inteligencia artificial",
