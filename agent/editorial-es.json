@@ -1,5 +1,29 @@
 [
   {
+    "slug": "azure-storage-fallo-varias-regiones",
+    "date": "2026-12-14",
+    "category": "Infraestructura",
+    "title": "Un fallo de Azure Storage interrumpe servicios en varias regiones",
+    "summary": "Microsoft dio por mitigada la incidencia que afectó a parte de Azure Storage y a servicios dependientes, como máquinas virtuales y bases de datos.",
+    "paragraphs": [
+      "El fallo afectó a parte de la infraestructura de almacenamiento de Azure en varias regiones entre las 17:20 UTC del 13 de diciembre y las 04:30 UTC del 14 de diciembre de 2026, según Microsoft. También interrumpió servicios dependientes, incluidas máquinas virtuales y bases de datos.",
+      "Microsoft dio la incidencia por mitigada a las 04:30 UTC del 14 de diciembre. La causa seguía bajo investigación y la evaluación inicial de Microsoft no encontró indicios de un incidente de ciberseguridad.",
+      "Si una aplicación de tu empresa depende de Azure y empezó a fallar durante ese periodo, pide a tu proveedor de TI que revise Azure Service Health para confirmar si tus recursos están afectados. Comprueba después que la aplicación vuelve a leer y guardar datos antes de dar por recuperado el servicio."
+    ],
+    "art": [
+      [
+        "azure-storage-fallo-varias-regiones.png",
+        "Un fallo de Azure Storage interrumpe servicios en varias regiones. Ilustración de un centro de datos con servidores conectados a nodos regionales. Una de las líneas se interrumpe entre dos puntos."
+      ]
+    ],
+    "sources": [
+      [
+        "Historial oficial de Azure · Incidente YG6T-SK8",
+        "https://azure.status.microsoft/en-gb/status/history/#incident=YG6T-SK8"
+      ]
+    ]
+  },
+  {
     "slug": "maryland-emergencia-ciberataque-desempleo",
     "date": "2026-12-12",
     "category": "Seguridad digital",
