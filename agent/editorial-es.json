@@ -1,5 +1,41 @@
 [
   {
+    "slug": "chatgpt-skydive-mac-disponibilidad-espana",
+    "date": "2026-12-15",
+    "category": "Inteligencia artificial",
+    "title": "ChatGPT ya puede manejar tu Mac en tiempo real. ¿Quién puede usarlo en España?",
+    "summary": "OpenAI ha empezado a desplegar Skydive en la app de ChatGPT para macOS. En España, el acceso inicial corresponde a usuarios con una plaza Premium asignada en ChatGPT Business.",
+    "paragraphs": [
+      "OpenAI lanzó Skydive el 14 de diciembre. La función permite que ChatGPT observe la pantalla del Mac y use el cursor y el teclado para actuar en las aplicaciones abiertas. Puedes darle instrucciones por voz o por escrito, ver lo que hace y cambiar la instrucción mientras trabaja. El despliegue es gradual.",
+      "Quién puede usarlo en España",
+      "La opción está llegando a los usuarios con una plaza Premium asignada en ChatGPT Business, también en España. El despliegue para Pro 100, 200 y 500 se limita a países fuera del Espacio Económico Europeo, Reino Unido y Suiza. Plus queda fuera del lanzamiento. Si tu plaza es elegible, actualiza la app de ChatGPT para Mac y comprueba si aparece Skydive en la barra lateral al entrar en el espacio de trabajo correcto.",
+      "Qué midió OpenAI",
+      "En la prueba de reacción, OpenAI midió cuánto tardaba el modelo en detectar información nueva en pantalla y hacer clic. En modo predeterminado, Skydive reaccionó 17 veces más rápido que el mismo modelo con la función anterior de uso del ordenador. En una prueba distinta con tareas completas de escritorio, el tiempo pasó de unos 11 minutos a unos 2 por tarea. Son mediciones de OpenAI en pruebas concretas. El tiempo de una tarea real también depende de cuánto tarden en responder sus aplicaciones.",
+      "Permisos, privacidad y consumo",
+      "macOS pide permiso para ver la pantalla y una autorización aparte para hacer clic y escribir. El micrófono es opcional si das las instrucciones por escrito. Puedes revocar cada permiso en Privacidad y seguridad de macOS o pulsar Detener para terminar la tarea. OpenAI afirma que no conserva las imágenes, el vídeo de pantalla ni el audio del micrófono de Skydive. Si sus controles detectan una señal de seguridad, puede conservar una transcripción de lo que pediste, un resumen textual de la pantalla y un registro de las acciones.",
+      "El uso incluido se comparte con ChatGPT Work y Codex. El tiempo que Skydive pasa escuchando cuenta incluso si guardas silencio. OpenAI estima unas cinco horas semanales para Business Premium si se dedica toda la asignación a Skydive. El margen disponible será menor si ya usaste parte de esa asignación con Work o Codex.",
+      "Una prueba reversible",
+      "Abre una copia local de una presentación de prueba con cifras ficticias. Pídele que cambie un gráfico de líneas a barras y mueva la leyenda debajo. Revisa el resultado en pantalla y deshaz el cambio si no te sirve. Así puedes evaluar si te ayuda con los pasos repetitivos de una aplicación que ya usas.",
+      "Skydive actúa en una sesión abierta en tu Mac y necesita que el equipo esté encendido para interactuar con su escritorio. Si quieres delegar una tarea mientras el Mac está apagado, necesitas que se ejecute en un entorno de nube y que tenga acceso allí a los archivos y herramientas del encargo."
+    ],
+    "art": [
+      [
+        "chatgpt-skydive-mac.png",
+        "ChatGPT maneja tu Mac en tiempo real. En la ilustración, un cursor señala una barra de un gráfico ficticio en la pantalla de un Mac."
+      ]
+    ],
+    "sources": [
+      [
+        "Anuncio de OpenAI · 14 dic 2026",
+        "https://openai.com/index/meet-skydive/"
+      ],
+      [
+        "Ayuda oficial de Skydive · consultada el 15 dic 2026",
+        "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac"
+      ]
+    ]
+  },
+  {
     "slug": "azure-storage-fallo-varias-regiones",
     "date": "2026-12-14",
     "category": "Infraestructura",
