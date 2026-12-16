@@ -1,5 +1,33 @@
 [
   {
+    "slug": "adobe-desactivar-ia-generativa-photoshop-lightroom",
+    "date": "2026-12-16",
+    "category": "Productividad",
+    "title": "Adobe permite desactivar la IA generativa en Photoshop y Lightroom",
+    "summary": "El nuevo ajuste permite trabajar con las herramientas de edición habituales y desactivar funciones como el relleno generativo en Photoshop y la eliminación generativa en Lightroom.",
+    "paragraphs": [
+      "Adobe añadió el 16 de diciembre un ajuste en Preferencias que permite desactivar y reactivar las funciones generativas de Photoshop y Lightroom. La opción viene activada por defecto. Herramientas que usan IA para otras tareas, como Seleccionar sujeto en Photoshop y las máscaras de Lightroom, siguen disponibles.",
+      "El cambio sirve a equipos que tienen que respetar instrucciones distintas según el encargo. Un diseñador puede recortar una copia de una foto de catálogo en Photoshop sin generar contenido para ampliar el encuadre. En Lightroom, un fotógrafo puede ajustar la exposición de un retrato con una máscara y mantener desactivada la eliminación generativa. Son dos usos ilustrativos de STRAGTA.",
+      "El ajuste está en Photoshop para escritorio y web, y en Lightroom para escritorio, Classic y web. Para escritorio, Adobe indica Photoshop 28.1, Lightroom 10.1 y Lightroom Classic 16.1. El anuncio no señala una restricción geográfica ni detalla requisitos adicionales de plan. Los metadatos generativos que ya contiene un archivo se conservan y los plugins de terceros quedan fuera del ajuste. Adobe prevé extender a los administradores este ajuste de funciones generativas por producto. En Lightroom para escritorio, Adobe indica reiniciar la aplicación después de cambiar la preferencia."
+    ],
+    "art": [
+      [
+        "adobe-desactivar-ia-generativa-photoshop-lightroom.png",
+        "Mesa de edición con una foto de catálogo y referencias a Photoshop y Lightroom."
+      ]
+    ],
+    "sources": [
+      [
+        "Anuncio oficial de Adobe · 16 dic 2026",
+        "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
+      ],
+      [
+        "Ayuda de Adobe · Ajuste en Lightroom para escritorio",
+        "https://helpx.adobe.com/lightroom/desktop/edit-photos/turn-generative-ai-features-off-or-on.html"
+      ]
+    ]
+  },
+  {
     "slug": "gemini-live-tareas-despues-llamada",
     "date": "2026-12-16",
     "category": "Inteligencia artificial",
