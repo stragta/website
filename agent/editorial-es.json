@@ -1,5 +1,30 @@
 [
   {
+    "slug": "gemini-live-tareas-despues-llamada",
+    "date": "2026-12-16",
+    "category": "Inteligencia artificial",
+    "title": "Gemini Live sigue trabajando después de colgar",
+    "summary": "Google empezó a desplegar en Android y iOS una actualización que permite a Gemini Live ejecutar varias tareas mientras hablas y avisarte cuando termina, incluso después de cerrar la conversación.",
+    "paragraphs": [
+      "Google anunció el 14 de diciembre que Gemini Live puede seguir trabajando después de que termine una conversación de voz. La actualización permite atender varias peticiones en paralelo y continuar con tareas pendientes en la web o en aplicaciones conectadas como Google Drive, Docs y Sheets. Cuando termina, Gemini envía una notificación.",
+      "Google pone como ejemplo mostrar objetos con la cámara del móvil y pedir a Gemini Live que los ordene en una lista en Sheets. Para probar si sirve como apoyo al inventario, prepara cinco artículos de muestra y pide una hoja con su nombre y cantidad. Cierra la conversación y, cuando llegue el aviso, coteja la lista con los artículos antes de usarla. Es una prueba propuesta por STRAGTA.",
+      "Durante la sesión, el gestor de actividad muestra el progreso. Google dice que Gemini está diseñado para pedir permiso antes de acciones como enviar un correo, editar un documento compartido o modificar una invitación del calendario.",
+      "La actualización se despliega de forma gradual en todo el mundo en Android e iOS. Google anuncia acceso gratuito en más de 70 idiomas y dialectos, con funciones que pueden requerir configuración o suscripción. El anuncio no da una fecha específica de llegada a cada cuenta en España."
+    ],
+    "art": [
+      [
+        "gemini-live-tareas-despues-llamada.png",
+        "Teléfono con una sesión de voz de Gemini Live finalizada y una notificación que indica que la lista está disponible para revisar."
+      ]
+    ],
+    "sources": [
+      [
+        "Anuncio oficial de Google · 14 dic 2026",
+        "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+      ]
+    ]
+  },
+  {
     "slug": "chatgpt-skydive-mac-disponibilidad-espana",
     "date": "2026-12-15",
     "category": "Inteligencia artificial",
