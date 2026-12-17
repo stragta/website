@@ -1,5 +1,33 @@
 [
   {
+    "slug": "meta-muse-india-carrito-whatsapp",
+    "date": "2026-12-17",
+    "category": "Inteligencia artificial",
+    "title": "Meta lleva Muse a India para preparar compras desde WhatsApp",
+    "summary": "El asistente de Meta puede preparar un carrito con servicios locales y pedir tu aprobación antes de comprar. En India se puede usar desde WhatsApp y la app de Muse para iPhone.",
+    "paragraphs": [
+      "Meta anunció el 15 de diciembre la llegada de Muse a India. El asistente recibe encargos en una conversación y puede preparar compras en comercios compatibles. La novedad es que el usuario puede iniciar la tarea desde WhatsApp y revisar lo que el asistente propone antes de confirmar un pedido.",
+      "BigBasket es uno de los servicios que Meta incluye en el lanzamiento y permite preparar un carrito de supermercado. En un ejemplo ilustrativo, una persona le pide a Muse que reúna arroz, verduras y yogur para cuatro personas. Antes de aprobar el pedido, revisa los artículos, las cantidades y el total. Meta indica que Muse pide autorización antes de completar una compra.",
+      "El lanzamiento en India está dirigido a mayores de edad. Meta confirma acceso desde WhatsApp y desde la app de Muse para iOS. La app para Android quedó anunciada para más adelante. La compañía ofrece un nivel gratuito y suscripciones para un uso mayor. El anuncio corresponde a India y no establece disponibilidad en España ni en Latinoamérica."
+    ],
+    "art": [
+      [
+        "meta-muse-india-carrito-whatsapp.png",
+        "Sobre una mesa de cocina, una lista de arroz, verduras y yogur aparece junto a un teléfono. En la conversación con Muse, el carrito está pendiente de revisión."
+      ]
+    ],
+    "sources": [
+      [
+        "Meta · Anuncio de lanzamiento · 15 dic 2026",
+        "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/amp/"
+      ],
+      [
+        "Meta · Servicios disponibles en India · 15 dic 2026",
+        "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/amp/"
+      ]
+    ]
+  },
+  {
     "slug": "adobe-desactivar-ia-generativa-photoshop-lightroom",
     "date": "2026-12-16",
     "category": "Productividad",
