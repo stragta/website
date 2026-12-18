@@ -1,5 +1,33 @@
 [
   {
+    "slug": "lyria-4-editar-musica-por-secciones",
+    "date": "2026-12-18",
+    "category": "Inteligencia artificial",
+    "title": "Google Flow Music permite rehacer un tramo de una canción sin regenerarla entera",
+    "summary": "Google incorporó Lyria 4 a Flow Music. El modelo permite editar un pasaje concreto o cambiar la pista de un instrumento dentro de un arreglo.",
+    "paragraphs": [
+      "Google lanzó Lyria 4 en Flow Music el 15 de diciembre de 2026. El modelo organiza la canción en secciones con marcas de tiempo, lo que permite modificar un fragmento y conservar el resto. También permite sustituir pistas individuales, por ejemplo la batería de un arreglo.",
+      "Un equipo que prepara la música para una demo puede probarlo con una maqueta instrumental propia. En este ejemplo ilustrativo, el equipo conserva el tema de apertura y pide una percusión más suave solo en el tramo donde empieza la explicación. Después escucha la unión entre ambos pasajes y comprueba si la voz se entiende mejor antes de exportar. La prueba puede hacerse con una copia de la maqueta y material propio o autorizado.",
+      "Google confirmó la edición por secciones y pistas en Flow Music. En la app Gemini, el lanzamiento comenzó como vista previa para cuentas elegibles de Google AI Ultra y Google dejó las funciones de edición para más adelante. La disponibilidad de ciertas funciones, como la carga de voces, varía según el producto y la región. El anuncio no fija una fecha particular de acceso por cuenta para España."
+    ],
+    "art": [
+      [
+        "lyria-4-editar-musica-por-secciones.png",
+        "Una mano tatuada ajusta una perilla de una mesa de sonido iluminada en tonos azules y morados."
+      ]
+    ],
+    "sources": [
+      [
+        "Anuncio de Google DeepMind · 15 de diciembre de 2026",
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+      ],
+      [
+        "Lanzamiento en Google Flow Music · 15 de diciembre de 2026",
+        "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
+      ]
+    ]
+  },
+  {
     "slug": "meta-muse-india-carrito-whatsapp",
     "date": "2026-12-17",
     "category": "Inteligencia artificial",
