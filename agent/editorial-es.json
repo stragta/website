@@ -1,5 +1,34 @@
 [
   {
+    "slug": "mistral-5-nano-flash-api-pesos-descargables",
+    "date": "2026-12-19",
+    "category": "Inteligencia artificial",
+    "title": "Mistral lanza dos modelos que puedes probar en su API o desplegar por tu cuenta",
+    "summary": "Mistral 5 Nano y Flash ya se pueden evaluar en vista previa pública. La empresa ofrece su API alojada y publica los pesos de ambos modelos bajo una licencia propia.",
+    "paragraphs": [
+      "Mistral presentó el 17 de diciembre de 2026 los modelos Mistral 5 Nano y Mistral 5 Flash. Ambos aceptan texto e imágenes y pueden devolver datos estructurados. Nano está orientado a tareas repetitivas de alto volumen. Flash se orienta a flujos de agentes y programación. Los dos están en vista previa pública a través de la API de Mistral y sus pesos están disponibles para descarga.",
+      "La doble vía permite empezar con una prueba pequeña en la API y después valorar si compensa desplegar el modelo en infraestructura propia. Los pesos se distribuyen bajo la licencia Mistral Ecosystem Open Weight 5. Un despliegue propio requiere revisar sus condiciones y dimensionar el equipo necesario.",
+      "Ejemplo ilustrativo. Una tienda recibe fotos de etiquetas de proveedores. Puede probar Nano con diez etiquetas ficticias y pedirle que devuelva referencia, talla y color en una tabla. Una persona compara cada fila con la imagen y registra los campos que faltan o se interpretaron mal. Esa revisión ayuda a decidir si merece una prueba más amplia antes de importar resultados al inventario.",
+      "La vista previa de la API tiene tarifas por uso. Por separado, Mistral anunció acceso a ambos modelos para usuarios de pago de Mistral Vibe. Las fuentes consultadas no especifican un calendario geográfico por país ni una fecha de salida de la vista previa. El ejemplo describe la vía API."
+    ],
+    "art": [
+      [
+        "mistral-5-nano-flash-api-pesos-descargables.png",
+        "Escena fotográfica de un servidor en una mesa de operaciones, con un portátil y una etiqueta de producto en primer plano. Texto: «Prueba Mistral 5 en la nube o en tu infraestructura». Se identifican Nano y Flash y la vista previa pública en la API."
+      ]
+    ],
+    "sources": [
+      [
+        "Anuncio de Mistral · 17 de diciembre de 2026",
+        "https://mistral.ai/news/mistral-5/"
+      ],
+      [
+        "Nota técnica de Mistral · 17 de diciembre de 2026",
+        "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview"
+      ]
+    ]
+  },
+  {
     "slug": "lyria-4-editar-musica-por-secciones",
     "date": "2026-12-18",
     "category": "Inteligencia artificial",
