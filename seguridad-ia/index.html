@@ -5,37 +5,37 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>7 prompts de IA para cuidar tu seguridad | STRAGTA</title>
 <link rel="canonical" href="https://stragta.com/seguridad-ia">
+<link rel="stylesheet" href="/assets/css/styles.css">
 <style>
-:root { color-scheme:dark; font-family:system-ui,sans-serif; color:#f6f4eb; background:#191a17; --accent:#c9f653; --line:#62655b; }
-* { box-sizing:border-box; }
-body { margin:0; line-height:1.6; }
-header,main { max-width:68rem; margin:auto; padding-inline:clamp(1rem,4vw,3rem); }
-header { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem; padding-block:1rem; border-bottom:1px solid var(--line); }
-header nav { display:flex; flex-wrap:wrap; gap:1rem; }
-a { color:var(--accent); text-underline-offset:.2em; }
-.brand { color:inherit; font-weight:800; }
-.brand span { color:var(--accent); }
-h1 { font-size:clamp(2.25rem,6vw,4.6rem); line-height:1.06; letter-spacing:-.045em; margin:0 0 1.3rem; max-width:18ch; }
-h2 { line-height:1.25; margin:0; }
-p { margin:.75rem 0; }
-.intro,.closing { padding-block:clamp(2.2rem,7vw,4.5rem); }
-.intro p,.closing p { max-width:65ch; }
-.notice { background:#262820; border-inline-start:4px solid var(--accent); padding:1rem 1.25rem; margin-top:1.6rem; }
-.notice p { margin-bottom:0; }
-.grid { display:grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap:1rem; align-items:start; }
-.topic { border:1px solid var(--line); border-radius:.75rem; padding:clamp(1rem,3vw,1.5rem); background:#23241f; }
-.topic h2 span { color:var(--accent); }
-details { margin:1rem 0; }
-summary { cursor:pointer; min-height:44px; padding-block:.5rem; color:var(--accent); }
-.prompt { white-space:pre-wrap; overflow-wrap:anywhere; padding:1rem; background:#191a17; border:1px solid var(--line); border-radius:.5rem; }
-button,.cta { display:inline-flex; align-items:center; min-height:44px; padding:.5rem .95rem; border:1px solid transparent; border-radius:.35rem; background:var(--accent); color:#191a17; font:inherit; font-weight:750; cursor:pointer; }
-:focus-visible { outline:3px solid #fff; outline-offset:4px; }
-.status:empty { display:none; }
-.signature { margin-top:1.7rem; }
-@media(max-width:44rem) { .grid { grid-template-columns:1fr; } }
+body.security-guide { color-scheme:dark; font-family:var(--f); color:var(--cream); background:var(--dark); --guide-line:color-mix(in srgb, var(--cream) 34%, var(--dark)); }
+.security-guide { margin:0; line-height:1.6; }
+.security-guide header,.security-guide main { max-width:68rem; margin:auto; padding-inline:clamp(1rem,4vw,3rem); }
+.security-guide header { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem; padding-block:1rem; border-bottom:1px solid var(--guide-line); }
+.security-guide header nav { position:static; height:auto; padding:0; background:none; border:0; backdrop-filter:none; display:flex; flex-wrap:wrap; gap:1rem; }
+.security-guide a { color:var(--accent); text-underline-offset:.2em; }
+.security-guide .brand { color:inherit; font-weight:800; }
+.security-guide .brand span { color:var(--accent); }
+.security-guide h1 { font-size:clamp(2.25rem,6vw,4.6rem); line-height:1.06; letter-spacing:-.045em; margin:0 0 1.3rem; max-width:18ch; }
+.security-guide h2 { line-height:1.25; margin:0; }
+.security-guide p { margin:.75rem 0; }
+.security-guide .intro,.security-guide .closing { padding-block:clamp(2.2rem,7vw,4.5rem); }
+.security-guide .intro p,.security-guide .closing p { max-width:65ch; }
+.security-guide .notice { background:var(--text); border-inline-start:4px solid var(--accent); padding:1rem 1.25rem; margin-top:1.6rem; }
+.security-guide .notice p { margin-bottom:0; }
+.security-guide .grid { display:grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap:1rem; align-items:start; }
+.security-guide .topic { border:1px solid var(--guide-line); border-radius:.75rem; padding:clamp(1rem,3vw,1.5rem); background:var(--text); }
+.security-guide .topic h2 span { color:var(--accent); }
+.security-guide details { margin:1rem 0; }
+.security-guide summary { cursor:pointer; min-height:44px; padding-block:.5rem; color:var(--accent); }
+.security-guide .prompt { white-space:pre-wrap; overflow-wrap:anywhere; padding:1rem; background:var(--dark); border:1px solid var(--guide-line); border-radius:.5rem; }
+.security-guide button,.security-guide .cta { display:inline-flex; align-items:center; min-height:44px; padding:.5rem .95rem; border:1px solid transparent; border-radius:.35rem; background:var(--accent); color:var(--dark); font:inherit; font-weight:750; cursor:pointer; }
+.security-guide :focus-visible { outline:3px solid var(--cream); outline-offset:4px; }
+.security-guide .status:empty { display:none; }
+.security-guide .signature { margin-top:1.7rem; }
+@media(max-width:44rem) { .security-guide .grid { grid-template-columns:1fr; } }
 </style>
 </head>
-<body>
+<body class="security-guide">
 <header>
   <a class="brand" href="https://www.stragta.com/es/">STRAGTA<span aria-hidden="true">:</span></a>
   <nav aria-label="Navegación principal">
