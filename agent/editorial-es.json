@@ -1,5 +1,33 @@
 [
   {
+    "slug": "foro-economico-mundial-formacion-ia-por-puesto",
+    "date": "2026-12-20",
+    "category": "Formación",
+    "title": "El Foro Económico Mundial muestra por qué conviene formar en IA según el puesto",
+    "summary": "Un análisis del Foro Económico Mundial encuentra que los empleadores esperan que la IA cambie de forma distinta el trabajo administrativo, el técnico y la atención al cliente. Para una pyme que prepara su plan de formación, el punto de partida puede ser una tarea real de cada equipo.",
+    "paragraphs": [
+      "El Foro Económico Mundial publicó el 17 de diciembre un análisis de las expectativas de los empleadores sobre la IA y el empleo hasta 2032. En el conjunto de la encuesta, la creación y el desplazamiento de puestos atribuidos a la IA generativa casi se compensan. El resultado agregado oculta diferencias importantes entre ocupaciones.",
+      "En los puestos administrativos analizados, los empleadores prevén un mayor grado de automatización y un papel humano centrado en resolver excepciones. Para los puestos técnicos, esperan con más frecuencia un desplazamiento de tareas hacia el diseño y las relaciones con otras personas. El informe de base, publicado el 3 de diciembre, recoge respuestas de más de 1.500 empleadores en 55 economías. Sus resultados son expectativas empresariales hasta 2032. El análisis no estima qué ocurrirá en una pyme concreta.",
+      "Una decisión de formación para una pyme es escoger primero la tarea que una persona debe aprender a revisar. Ejemplo ilustrativo: en una sesión de administración, el equipo compara un pedido ficticio con un resumen generado por IA. Busca una cantidad que no coincide y ensaya cómo documentar el error y a quién escalarlo. Ese ejercicio permite observar si el equipo sabe detectar y corregir una excepción antes de aplicar el flujo a pedidos reales."
+    ],
+    "art": [
+      [
+        "foro-economico-mundial-formacion-ia-por-puesto.png",
+        "Foto editorial de dos personas de un equipo administrativo comparando un pedido impreso con un resumen en pantalla durante una formación. Titular: «Forma a tu equipo en IA según su trabajo»; apoyo: «Un ejercicio para detectar errores en pedidos»."
+      ]
+    ],
+    "sources": [
+      [
+        "Análisis del Foro Económico Mundial · 17 de diciembre de 2026",
+        "https://www.weforum.org/stories/jobs-and-the-future-of-work/ai-impact-on-jobs-what-employers-expect-workers"
+      ],
+      [
+        "Future of Jobs Report 2027 · 3 de diciembre de 2026",
+        "https://www.weforum.org/publications/the-future-of-jobs-report-2027"
+      ]
+    ]
+  },
+  {
     "slug": "mistral-5-nano-flash-api-pesos-descargables",
     "date": "2026-12-19",
     "category": "Inteligencia artificial",
