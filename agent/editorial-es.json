@@ -1,5 +1,34 @@
 [
   {
+    "slug": "chatgpt-voz-guia-pantalla-movil-gpt-live-1-2",
+    "date": "2026-12-21",
+    "category": "Inteligencia artificial",
+    "title": "ChatGPT renueva su modo de voz y te guía en la pantalla del móvil",
+    "summary": "OpenAI empezó a llevar GPT‑Live‑1.2 al vídeo y la pantalla compartida de ChatGPT. Cuando la opción aparezca en la app de iPhone o Android, podrás mostrar la pantalla y pedir ayuda por voz mientras haces tú los pasos.",
+    "paragraphs": [
+      "OpenAI presentó GPT‑Live‑1.2 el 18 de diciembre de 2026. El nuevo modelo puede escuchar, hablar y procesar vídeo al mismo tiempo. Compartir la pantalla o la cámara ya era posible con el modo anterior. La novedad es el modelo que ahora responde mientras ve lo que le muestras.",
+      "Para decidir si sirve en una formación interna, prueba con un formulario ficticio que muestre «Referencia», «Cantidad» y «Notas». Comparte la pantalla desde una conversación de voz y pregunta «¿Dónde va la referencia del pedido y qué debo revisar antes de guardar?». La persona que practica comprueba la indicación y realiza cada paso. Es un ejercicio ilustrativo de STRAGTA. OpenAI advierte que el modelo puede interpretar mal textos pequeños o dar por terminado un paso que sigue pendiente.",
+      "En este ejercicio, ChatGPT orienta durante la conversación y tú tocas la pantalla. Skydive actúa sobre el cursor y el teclado de un Mac. La función que Google anunció para Gemini Live permite continuar tareas después de colgar. Aquí la ayuda se presta mientras compartes la pantalla en la sesión de voz.",
+      "El vídeo en directo y la pantalla compartida se despliegan gradualmente en la app de ChatGPT para iOS y Android con Plus, Pro, Business y Enterprise elegible. El audio puede llegar antes que los controles de cámara y pantalla. Los permisos del espacio de trabajo pueden limitar el acceso. Los espacios Enterprise con residencia de inferencia en Emiratos Árabes Unidos siguen con Live 1.1 y solo audio en este lanzamiento. Free y Go reciben GPT‑Live‑1.2 Quip para voz, sin vídeo ni pantalla compartida. Estas condiciones corresponden a ChatGPT móvil. Que el modelo de voz también llegue a Codex y Dots no extiende por sí solo la función de compartir pantalla a esas superficies."
+    ],
+    "art": [
+      [
+        "chatgpt-voz-guia-pantalla-movil-gpt-live-1-2.png",
+        "Ilustración de acabado fotográfico de una persona sosteniendo un móvil con un formulario ficticio y acercando otro dedo al campo señalado; una colega aparece desenfocada al fondo. Texto: «Muestra tu pantalla móvil y pide ayuda por voz» y «Un formulario de prueba con ChatGPT»."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenAI · Anuncio de GPT‑Live‑1.2 del 18 de diciembre de 2026",
+        "https://openai.com/index/introducing-gpt-live-1-2/"
+      ],
+      [
+        "OpenAI · Ayuda de ChatGPT Voice, consultada para la edición del 21 de diciembre",
+        "https://help.openai.com/en/articles/20001274-chatgpt-voice#share-video-or-your-screen"
+      ]
+    ]
+  },
+  {
     "slug": "foro-economico-mundial-formacion-ia-por-puesto",
     "date": "2026-12-20",
     "category": "Formación",
