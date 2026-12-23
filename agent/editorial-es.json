@@ -1,5 +1,49 @@
 [
   {
+    "slug": "congreso-mantiene-plazo-sif-verifactu-octubre-2028",
+    "date": "2026-12-23",
+    "category": "Sistemas empresariales",
+    "title": "El Congreso mantiene el aplazamiento de VeriFactu",
+    "summary": "La convalidación del decreto mantiene el plazo fijado en noviembre para adaptar los programas de facturación en España. Según la AEAT, los usuarios obligados deben tener sus sistemas adaptados antes del 6 de octubre de 2028.",
+    "paragraphs": [
+      "La Diputación Permanente del Congreso convalidó el 22 de diciembre el Real Decreto-ley 43/2026, según informó Cadena SER tras la votación. La decisión mantiene la ampliación del plazo que el decreto estableció en noviembre. La AEAT indica que los usuarios obligados deben adaptar sus sistemas informáticos de facturación (SIF) antes del 6 de octubre de 2028.",
+      "Ese plazo corresponde a los requisitos del programa de facturación. La factura electrónica entre empresas y profesionales (B2B) tiene sus propias fases. VERI*FACTU es una modalidad de cumplimiento que remite los registros a la AEAT. La normativa de los SIF también contempla una modalidad sin esa remisión sistemática. El plazo se refiere a los usuarios incluidos en el ámbito de la norma.",
+      "Si tu empresa usa un ERP para facturar, identifica la versión que tienes instalada y pide al proveedor la declaración responsable del fabricante para la versión con la que prevé cumplir. Así puedes saber si ya cuentas con esa versión o tienes que programar una actualización. Revisa por separado el calendario de factura electrónica B2B."
+    ],
+    "art": [
+      [
+        "congreso-mantiene-plazo-sif-verifactu-octubre-2028.png",
+        "Factura ilustrativa delante de un portátil con un programa de facturación esquemático y un calendario de octubre de 2028 al fondo. Texto: «El Congreso mantiene el aplazamiento de VeriFactu» y «Antes del 6 de octubre de 2028 · SIF · usuarios obligados»."
+      ]
+    ],
+    "sources": [
+      [
+        "BOE · Real Decreto-ley 43/2026 del 24 de noviembre",
+        "https://www.boe.es/eli/es/rdl/2026/11/24/43"
+      ],
+      [
+        "AEAT · Nota sobre el plazo de adaptación",
+        "https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/nota-informativa-ampliacion-plazo-adaptacion-facturacion.html"
+      ],
+      [
+        "AEAT · Factura electrónica entre empresas · 7 de octubre de 2026",
+        "https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/octubre/7/solucion-publica-facturacion-electronica.html"
+      ],
+      [
+        "AEAT · Declaración responsable por versión",
+        "https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/cuestiones-generales/certificacion-sistemas-informaticos_.html"
+      ],
+      [
+        "Cadena SER · Resultado de la votación del 22 de diciembre de 2026",
+        "https://cadenaser.com/nacional/2026/12/22/el-congreso-convalida-los-cuatro-decretos-previos-a-las-elecciones-y-el-de-subida-de-las-pensiones-cadena-ser/"
+      ],
+      [
+        "Congreso · Sesión del 22 de diciembre de 2026 · Expediente 130/000074",
+        "https://app.congreso.es/AudiovisualCongreso/audiovisualdetalledisponible?codOrgano=500&codSesion=13&fechaSesion=22%2F12%2F2026&idLegislaturaElegida=15"
+      ]
+    ]
+  },
+  {
     "slug": "openai-eim1-boda-virtual-permisos-agentes",
     "date": "2026-12-22",
     "category": "Inteligencia artificial",
