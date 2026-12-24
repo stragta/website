@@ -1,5 +1,33 @@
 [
   {
+    "slug": "chatgpt-dots-acuerdos-reuniones-mac",
+    "date": "2026-12-24",
+    "category": "Inteligencia artificial",
+    "title": "ChatGPT permite preguntar qué se acordó sin interrumpir la reunión",
+    "summary": "Los dots de ChatGPT pueden seguir una reunión desde la app para Mac con permiso de los asistentes. La función se está desplegando para cuentas Business y Enterprise elegibles.",
+    "paragraphs": [
+      "OpenAI anunció el 22 de diciembre que los dots de ChatGPT, sus asistentes personales, pueden transcribir reuniones usando el audio del Mac. Con permiso de todos los participantes, el usuario puede preguntar en privado por un acuerdo mientras la llamada sigue. Al detener la grabación, las notas y la lista de tareas quedan en ChatGPT Space.",
+      "La función puede servir para aclarar un compromiso antes de actuar. OpenAI pone el ejemplo de preguntar si se acordó enviar toda una presentación o solo la diapositiva de precios. En una prueba interna, compara la respuesta con lo que recuerda el equipo y confirma qué material se compartirá antes de enviarlo.",
+      "OpenAI anunció un despliegue global gradual en la aplicación de escritorio para macOS, para usuarios elegibles de ChatGPT Business y Enterprise. En Enterprise un administrador debe habilitar la función. El dot usa el audio del equipo y la lista de participantes de la llamada no incorpora un asistente adicional."
+    ],
+    "art": [
+      [
+        "chatgpt-dots-acuerdos-reuniones-mac.png",
+        "Persona consulta en su Mac durante una reunión que continúa al fondo."
+      ]
+    ],
+    "sources": [
+      [
+        "Notas de versión de ChatGPT · 22 de diciembre de 2026",
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      ],
+      [
+        "OpenAI · Guía para empezar con tu dot",
+        "https://help.openai.com/es-es/articles/20001530-getting-started-with-your-dot"
+      ]
+    ]
+  },
+  {
     "slug": "congreso-mantiene-plazo-sif-verifactu-octubre-2028",
     "date": "2026-12-23",
     "category": "Sistemas empresariales",
