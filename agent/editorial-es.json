@@ -1,5 +1,33 @@
 [
   {
+    "slug": "barracuda-esg-comprobar-parche-correo",
+    "date": "2026-12-25",
+    "category": "Ciberseguridad",
+    "title": "Barracuda corrige un fallo explotado en su filtro de correo empresarial",
+    "summary": "La alerta del 24 de diciembre recuerda que las empresas que usan Barracuda Email Security Gateway deben comprobar el parche. Los equipos con firmware 9.1.x o anterior necesitan actualizar a 9.4.0.033 según el fabricante.",
+    "paragraphs": [
+      "MyCERT publicó el 24 de diciembre la alerta MA-1525.122026 sobre una vulnerabilidad ya explotada en Barracuda Email Security Gateway (ESG). Barracuda comunicó el fallo el 16 de diciembre, confirmó ataques contra un número limitado de equipos y publicó el parche BNSF-40690. La actualización de su aviso del día 18 añadió información para que los equipos de seguridad puedan investigar posibles incidentes. El Centro Canadiense de Ciberseguridad corroboró la explotación e informó de que CISA añadió el fallo a su catálogo KEV el 17 de diciembre.",
+      "Si tu empresa usa el equipo ESG para filtrar su correo, pide a soporte la versión de firmware instalada y la confirmación de que aplicó el parche. Barracuda lo distribuyó automáticamente para las ramas 9.2.x, 9.3.x y 9.4.x, y recomienda comprobar que se instaló. Para la rama 9.1.x o anterior indica actualizar a 9.4.0.033 para recibir la corrección. El aviso se refiere al equipo ESG.",
+      "Si hay indicios de un incidente, pide al proveedor que revise el equipo con el soporte de Barracuda. Aplicar el parche corrige el fallo y puede hacer falta una revisión aparte para detectar o retirar cambios previos. Esta distinción ayuda a planificar la continuidad del correo."
+    ],
+    "art": [
+      [
+        "barracuda-esg-comprobar-parche-correo.png",
+        "Armario de red con equipos genéricos de protección del correo y el titular pide comprobar el parche de Barracuda ESG."
+      ]
+    ],
+    "sources": [
+      [
+        "Aviso de Barracuda · publicado el 16 y actualizado el 18 de diciembre de 2026",
+        "https://trust.barracuda.com/security/cve-2026-151754"
+      ],
+      [
+        "Canadian Centre for Cyber Security · Aviso AV26-1275, actualización 1 · 17 de diciembre de 2026",
+        "https://www.cyber.gc.ca/en/alerts-advisories/barracuda-security-advisory-av26-1275"
+      ]
+    ]
+  },
+  {
     "slug": "chatgpt-dots-acuerdos-reuniones-mac",
     "date": "2026-12-24",
     "category": "Inteligencia artificial",
