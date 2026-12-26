@@ -1,5 +1,33 @@
 [
   {
+    "slug": "claude-5-6-copilot-word-excel-powerpoint",
+    "date": "2026-12-26",
+    "category": "Inteligencia artificial",
+    "title": "Microsoft lleva Claude 5.6 a Copilot en Word, Excel y PowerPoint",
+    "summary": "Microsoft incorpora Claude Sonnet 5.6 y Opus 5.6 a Copilot. El despliegue depende de la región y de la organización, y el acceso lo gestiona el administrador de Microsoft 365.",
+    "paragraphs": [
+      "Microsoft empezó el 22 de diciembre a desplegar Claude Sonnet 5.6 y Opus 5.6 para usuarios elegibles de Copilot en Word, Excel y PowerPoint. El anuncio también incluye Copilot Chat, Studio y Cowork. Para un equipo que ya usa Microsoft 365, la novedad permite evaluar estos modelos en las aplicaciones donde trabaja.",
+      "Antes de usar archivos de clientes, pide al administrador que compruebe en el centro de administración si los modelos están disponibles para tu organización y bajo qué condiciones se procesan los datos. Microsoft indica que Anthropic actúa como subprocesador en Sonnet 5.6 sin retener contenido. En Opus 5.6 ese esquema se ofrece a organizaciones elegibles. Las demás deben aceptar expresamente la retención de datos para habilitarlo. Esa opción está desactivada por defecto. Para organizaciones que exijan procesamiento dentro del límite de datos de la UE, Microsoft Learn solo enumera actualmente los modelos Claude 5.5 dentro de ese compromiso; conviene comprobarlo antes de habilitar los 5.6.",
+      "Si el acceso está habilitado, una prueba ilustrativa para finanzas es usar un presupuesto ficticio y pedir a Copilot que señale las partidas con mayor variación en Excel. Comprueba los importes y porcentajes con las fórmulas originales antes de decidir si lo incorporas al proceso de revisión."
+    ],
+    "art": [
+      [
+        "claude-5-6-copilot-word-excel-powerpoint.png",
+        "Responsable financiera revisa en su portátil una hoja de cálculo ficticia; titular anuncia Claude 5.6 en Copilot para Word, Excel y PowerPoint."
+      ]
+    ],
+    "sources": [
+      [
+        "Microsoft · Anuncio de Copilot · 22 dic 2026",
+        "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-co/4584239"
+      ],
+      [
+        "Microsoft Learn · Acceso y tratamiento de datos",
+        "https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor"
+      ]
+    ]
+  },
+  {
     "slug": "barracuda-esg-comprobar-parche-correo",
     "date": "2026-12-25",
     "category": "Ciberseguridad",
