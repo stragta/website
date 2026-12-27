@@ -1,5 +1,34 @@
 [
   {
+    "slug": "chatgpt-business-contenido-entrenamiento-creditos",
+    "date": "2026-12-27",
+    "category": "Inteligencia artificial",
+    "title": "ChatGPT Business detalla qué implica compartir contenido a cambio de créditos",
+    "summary": "En las condiciones del 21 de diciembre, OpenAI describe un programa voluntario que ofrece créditos u otros beneficios a cambio de contenido designado. El uso de lo ya compartido para entrenar y desarrollar modelos puede continuar tras salir del programa.",
+    "paragraphs": [
+      "OpenAI publicó el 21 de diciembre las condiciones de un programa voluntario de intercambio de contenido para ChatGPT Business. A cambio del contenido designado, OpenAI ofrece créditos de ChatGPT u otros beneficios. La oferta concreta indica qué recibe la organización y cuándo.",
+      "Los datos de ChatGPT Business están excluidos del entrenamiento por defecto. Solo los propietarios del espacio de trabajo pueden cambiar el ajuste de participación cuando esté disponible. El contenido designado puede usarse para entrenamiento, investigación, evaluación y pruebas. Al salir del programa se detiene la recopilación de nuevo contenido bajo esas condiciones. Según los términos, OpenAI conserva indefinidamente el derecho a usar el contenido ya compartido para esos fines.",
+      "Para fines de desarrollo, OpenAI actúa como responsable independiente del tratamiento de los datos personales incluidos en el contenido designado. Ese uso queda fuera del acuerdo de tratamiento de datos (DPA). La ayuda oficial indica que el propietario debe informar a los miembros del espacio de trabajo antes de activar la opción.",
+      "Antes de activar la opción, el propietario del espacio puede revisar qué contenido designa la oferta, quién tiene autoridad para aceptarla y si el material incluye información confidencial, sensible o de terceros. Las condiciones exigen anonimizar o suprimir esa información sensible, confidencial o propietaria antes de compartirla y contar con los permisos necesarios. La documentación consultada no fija una fecha de disponibilidad por país ni un incentivo uniforme. La decisión forma parte de la revisión de datos y permisos al implantar herramientas de IA."
+    ],
+    "art": [
+      [
+        "chatgpt-business-contenido-entrenamiento-creditos.png",
+        "Responsable de empresa revisa en su portátil una oferta ilustrada sin importes; titular pregunta qué se comparte a cambio de créditos en ChatGPT Business."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenAI · Condiciones del programa · 21 dic 2026",
+        "https://openai.com/policies/chatgpt-business-content-sharing-terms/"
+      ],
+      [
+        "OpenAI · Ayuda sobre privacidad de ChatGPT Business",
+        "https://help.openai.com/en/articles/8798634-managing-data-sharing-and-privacy-in-chatgpt-business"
+      ]
+    ]
+  },
+  {
     "slug": "claude-5-6-copilot-word-excel-powerpoint",
     "date": "2026-12-26",
     "category": "Inteligencia artificial",
