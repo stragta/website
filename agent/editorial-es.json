@@ -1,5 +1,29 @@
 [
   {
+    "slug": "anthropic-oss-scanner-parches-software-libre",
+    "date": "2026-12-28",
+    "category": "Ciberseguridad",
+    "title": "Proyectos de software libre corrigen más de 21.000 problemas señalados por la IA de Anthropic",
+    "summary": "Anthropic publicó el primer balance de OSS Scanner. El informe cuantifica las correcciones realizadas por los responsables de los proyectos y ayuda a distinguir entre un problema reportado, una corrección publicada y una actualización instalada.",
+    "paragraphs": [
+      "Anthropic informó el 22 de diciembre de que los responsables de proyectos de software libre habían corregido 21.337 problemas reportados por OSS Scanner, su herramienta gratuita y voluntaria. Al 15 de diciembre, la herramienta había enviado 85.077 informes y Anthropic había registrado la participación de 594 proyectos en el balance. Los responsables de cada proyecto revisan los avisos y deciden qué corregir.",
+      "Para una pyme que depende de software libre, la decisión práctica es comprobar si la versión que usa ya incluye la corrección que publicó el proveedor. Pide al equipo de TI o a quien mantiene la aplicación que elija una dependencia importante y anote tres datos: versión instalada, primera versión corregida y fecha prevista de actualización. Es un ejercicio de mantenimiento propuesto por STRAGTA para su línea de seguridad e infraestructura.",
+      "OSS Scanner se ofrece a responsables de proyectos de software libre que se inscriben voluntariamente. Las cifras corresponden al programa y al corte del informe. Incluyen distintos tipos de problemas, entre ellos sugerencias de refuerzo, y no miden cuántas empresas han instalado los parches."
+    ],
+    "art": [
+      [
+        "anthropic-oss-scanner-parches-software-libre.png",
+        "Persona de mantenimiento revisa avisos y correcciones en una estación de trabajo; titular resume el balance de problemas corregidos en software libre."
+      ]
+    ],
+    "sources": [
+      [
+        "Informe de Anthropic · 22 de diciembre de 2026",
+        "https://www.anthropic.com/research/oss-scanner-dec-2026"
+      ]
+    ]
+  },
+  {
     "slug": "chatgpt-business-contenido-entrenamiento-creditos",
     "date": "2026-12-27",
     "category": "Inteligencia artificial",
