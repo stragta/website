@@ -1,5 +1,30 @@
 [
   {
+    "slug": "qommonsai-japon-brecha-registros-exposicion",
+    "date": "2026-12-29",
+    "category": "Seguridad digital",
+    "title": "QommonsAI amplía a 334.426 los registros de nombres cuya filtración no puede descartar",
+    "summary": "Polimill confirmó filtraciones en su plataforma de IA para organismos públicos de Japón. El recuento provisional de registros potencialmente expuestos aumentó al revisar qué datos estaban al alcance del intruso. La plataforma seguía suspendida al cierre del último parte.",
+    "paragraphs": [
+      "Polimill informó el 28 de diciembre de 2026 que no podía determinar si se habían filtrado 334.426 registros de nombres de QommonsAI. Al ampliar la investigación, la empresa incorporó al recuento los registros que un tercero pudo consultar y para los que no había evidencia suficiente para confirmar o descartar la lectura.",
+      "El recuento se hace por contrato y puede repetir nombres entre contratos. En ese mismo informe, Polimill separó los registros de nombres potencialmente expuestos de los 39 cuya filtración confirmó. También confirmó que parte del contenido de conversaciones y documentos se había filtrado. Seguía investigando si ese material contenía datos de residentes.",
+      "Polimill suspendió QommonsAI y Surfvote el 22 de diciembre y notificó el avance de la investigación a 1.202 administraciones territoriales usuarias de QommonsAI. En el parte del 28 de diciembre a las 22:30 en Japón, ambos servicios seguían suspendidos y la compañía no esperaba reabrirlos antes de fin de año.",
+      "Antes de incorporar una herramienta de IA a un proceso con documentación interna, pide a tu proveedor que muestre qué accesos de lectura quedan registrados y qué evidencia puede entregar en caso de incidente. Esa comprobación ayuda a evaluar el proveedor y a preparar la respuesta ante una filtración. Conecta con la evaluación de tecnología y el diagnóstico de seguridad de STRAGTA."
+    ],
+    "art": [
+      [
+        "qommonsai-japon-brecha-registros-exposicion.png",
+        "Foto de archivo de un escritorio de oficina con portátil, documentos y fichas; acompaña la noticia de QommonsAI y no muestra el incidente."
+      ]
+    ],
+    "sources": [
+      [
+        "Polimill · Octavo comunicado · 28 de diciembre de 2026",
+        "https://polimill.jp/261222-3/"
+      ]
+    ]
+  },
+  {
     "slug": "anthropic-oss-scanner-parches-software-libre",
     "date": "2026-12-28",
     "category": "Ciberseguridad",
