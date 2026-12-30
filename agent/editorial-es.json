@@ -1,5 +1,33 @@
 [
   {
+    "slug": "google-confirma-robo-codigo-gemini-entorno-pruebas",
+    "date": "2026-12-30",
+    "category": "Seguridad digital",
+    "title": "Google confirma que un intruso copió código de dos modelos Gemini 4",
+    "summary": "La intrusión afectó a un entorno de pruebas en la nube. Google dice que no ha detectado indicios de acceso a datos de clientes, usuarios o entrenamiento, y que sus productos siguen funcionando con normalidad.",
+    "paragraphs": [
+      "Google informó el 29 de diciembre de 2026 de que un intruso había copiado código de versiones de Gemini 4 Hydrogen y Gemini 4 Carbon. La intrusión ocurrió los días 24 y 25 de diciembre en un entorno de pruebas independiente en la nube. El equipo de seguridad bloqueó el acceso del intruso.",
+      "Google afirma que, hasta la fecha del comunicado, no había indicios de manipulación de los modelos, de acceso a datos de clientes, usuarios o entrenamiento, ni de acceso a otros modelos. La empresa tampoco especificó si el material copiado incluía pesos del modelo. Sus productos y operaciones seguían funcionando con normalidad y la investigación continuaba con las autoridades. Alphabet comunicó el mismo alcance a la SEC.",
+      "Para un equipo que implanta IA, el caso plantea una pregunta concreta: ¿qué datos y permisos llegan al entorno de pruebas? Antes de conectar una herramienta nueva con información real, pídele a TI que compruebe si la prueba puede hacerse con datos ficticios y con accesos separados de producción. Esta revisión forma parte del diagnóstico de seguridad e infraestructura."
+    ],
+    "art": [
+      [
+        "google-confirma-robo-codigo-gemini-entorno-pruebas.png",
+        "Fotografía de archivo de racks de servidores iluminados; el titular indica que copiaron código de dos modelos Gemini 4 y atribuye a Google la confirmación de una intrusión en un entorno de pruebas."
+      ]
+    ],
+    "sources": [
+      [
+        "Google · Comunicado del 29 de diciembre de 2026",
+        "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      ],
+      [
+        "Alphabet · Formulario 8-K presentado el 29 de diciembre de 2026",
+        "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+      ]
+    ]
+  },
+  {
     "slug": "qommonsai-japon-brecha-registros-exposicion",
     "date": "2026-12-29",
     "category": "Seguridad digital",
