@@ -1,5 +1,33 @@
 [
   {
+    "slug": "aws-bedrock-agentes-openai-retomar-tareas",
+    "date": "2026-12-31",
+    "category": "Inteligencia artificial",
+    "title": "AWS prueba un servicio para que los agentes de OpenAI retomen tareas pendientes",
+    "summary": "Amazon Bedrock Managed Agents for OpenAI entra en vista previa. AWS gestiona la ejecución del agente y conserva el contexto de cada sesión. El equipo decide qué herramientas puede usar y dónde se ejecutan.",
+    "paragraphs": [
+      "AWS presentó el 28 de diciembre de 2026 Amazon Bedrock Managed Agents for OpenAI. El servicio conserva el contexto de una sesión entre interacciones, de modo que un agente puede retomar una tarea cuando llega información nueva. AWS gestiona las llamadas al modelo y el estado de la sesión en Bedrock. Las herramientas y los comandos, cuando se habilitan, se ejecutan en un entorno controlado por el cliente.",
+      "AWS ilustra la función con una factura que supera el importe autorizado y que el proveedor corrige después. Al recibir el documento corregido, el agente puede retomar la misma sesión y repetir la comparación. Para decidir si vale la pena implantarlo, prueba ese flujo con documentos ficticios y mide si conserva la referencia correcta y detecta la diferencia. La validación y la aprobación del pago quedan a cargo del equipo. La prueba forma parte de la evaluación de automatizaciones antes de conectarlas al ERP.",
+      "La vista previa está disponible en Mumbai, Virginia del Norte, Ohio y Oregón. La lista actual de AWS no incluye regiones europeas. Si tu empresa requiere procesar datos en la UE, comprueba primero la región del modelo y de la sesión. AWS indica que durante la vista previa no cobra un suplemento por el servicio gestionado. Sí factura el uso de los modelos y de los recursos de AWS que utilice la aplicación."
+    ],
+    "art": [
+      [
+        "aws-bedrock-agentes-openai-retomar-tareas.png",
+        "Foto de archivo de un portátil junto a recibos; el titular presenta la vista previa de agentes de OpenAI en Amazon Bedrock que retoman tareas pendientes."
+      ]
+    ],
+    "sources": [
+      [
+        "AWS · Anuncio del 28 de diciembre de 2026",
+        "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+      ],
+      [
+        "AWS · Guía oficial de la vista previa",
+        "https://docs.aws.amazon.com/us_en/bedrock/latest/userguide/bedrock-managed-agents-openai.html"
+      ]
+    ]
+  },
+  {
     "slug": "google-confirma-robo-codigo-gemini-entorno-pruebas",
     "date": "2026-12-30",
     "category": "Seguridad digital",
