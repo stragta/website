@@ -1,5 +1,33 @@
 [
   {
+    "slug": "zoho-incidente-comprobar-facturas-renovaciones",
+    "date": "2027-01-01",
+    "category": "Seguridad digital",
+    "title": "Zoho alerta sobre posibles facturas falsas tras el robo de datos de clientes",
+    "summary": "Zoho confirmó que un intruso copió registros internos de su relación con algunos clientes. El proveedor recomienda comprobar las solicitudes de pago que aludan a facturas o renovaciones.",
+    "paragraphs": [
+      "Zoho informó el 30 de diciembre de 2026 de que un intruso copió registros internos sobre algunos clientes. El aviso, actualizado el día 31, indica que el material podría incluir datos de contacto y detalles de suscripciones, renovaciones, facturas, pagos y contratos. La investigación sigue abierta y Zoho está notificando directamente a los clientes afectados.",
+      "Según el proveedor, el incidente dejó intactos los datos que los clientes guardan en las aplicaciones de Zoho, sus credenciales de acceso y sus números de tarjeta o cuenta bancaria. Zoho advierte del riesgo de suplantación si llega una solicitud de pago que alude a una factura o renovación real. El aviso presenta ese escenario como riesgo.",
+      "Para el equipo de finanzas, la decisión es qué hacer si un mensaje pide cambiar la cuenta de destino de una factura. Deja el pago pendiente y consulta el importe y los datos de pago en el portal oficial, entrando por tu ruta habitual. Si queda alguna duda, valida la solicitud por un contacto de soporte que ya conozcas. Esta comprobación se puede incorporar a la formación sobre suplantación de proveedores y a la revisión de procesos de pago."
+    ],
+    "art": [
+      [
+        "zoho-incidente-comprobar-facturas-renovaciones.png",
+        "Foto de archivo de una profesional revisando documentos financieros junto a un portátil; el titular dice que Zoho alerta sobre posibles facturas falsas."
+      ]
+    ],
+    "sources": [
+      [
+        "Aviso de Zoho · 30 de diciembre de 2026, actualizado el 31",
+        "https://www.zoho.com/blog/general/security-notice.html"
+      ],
+      [
+        "Zoho · Versión inicial del 30 de diciembre de 2026",
+        "https://cdn.zoho.com/blog/general/security-notice.html"
+      ]
+    ]
+  },
+  {
     "slug": "aws-bedrock-agentes-openai-retomar-tareas",
     "date": "2026-12-31",
     "category": "Inteligencia artificial",
