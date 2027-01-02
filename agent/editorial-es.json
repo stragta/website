@@ -1,5 +1,33 @@
 [
   {
+    "slug": "openai-retira-texto-a-voz-api-6-enero",
+    "date": "2027-01-02",
+    "category": "Inteligencia artificial",
+    "title": "OpenAI retira tres modelos de voz el 6 de enero. Qué revisar si tu aplicación los usa",
+    "summary": "Las integraciones que convierten texto en audio con tts-1, tts-1-hd o gpt-4o-mini-tts deben preparar la transición. El sustituto recomendado usa otra interfaz de la API.",
+    "paragraphs": [
+      "OpenAI tiene previsto retirar el 6 de enero de 2027 tres modelos de síntesis de voz de su API: tts-1, tts-1-hd y gpt-4o-mini-tts, incluidas las versiones de este último que enumera su calendario. La empresa anunció la retirada el 1 de octubre. A la fecha de esta edición, los modelos figuran como obsoletos y todavía pueden usarse hasta el cierre programado. El cambio afecta a integraciones que llaman a esos modelos mediante la API.",
+      "OpenAI recomienda migrar a gpt-realtime-2.1-mini mediante la API Realtime. Ese modelo no admite la ruta /v1/audio/speech. El cambio requiere adaptar la integración y comprobar la voz, el formato de salida y los requisitos de retención. OpenAI advierte que el audio generado puede apartarse del texto palabra por palabra.",
+      "Si tu empresa genera audios a partir de guiones, localiza el identificador exacto del modelo en la configuración y comprueba si está en la lista de retirada. Como prueba ilustrativa, procesa un guion ficticio breve con la integración actual y con la nueva. Compara la grabación completa con el texto y verifica que el reproductor acepte el formato antes de cambiar el flujo. Esta comprobación forma parte de la revisión de automatizaciones y de producción audiovisual."
+    ],
+    "art": [
+      [
+        "openai-retira-texto-a-voz-api-6-enero.png",
+        "Foto de estudio de audio con auriculares y un monitor de edición; el titular informa que OpenAI retira tres modelos de voz de la API el 6 de enero de 2027."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenAI · Calendario de retiradas · aviso del 1 de octubre de 2026",
+        "https://developers.openai.com/api/docs/deprecations"
+      ],
+      [
+        "OpenAI · Guía oficial de texto a voz",
+        "https://developers.openai.com/api/docs/guides/text-to-speech"
+      ]
+    ]
+  },
+  {
     "slug": "zoho-incidente-comprobar-facturas-renovaciones",
     "date": "2027-01-01",
     "category": "Seguridad digital",
